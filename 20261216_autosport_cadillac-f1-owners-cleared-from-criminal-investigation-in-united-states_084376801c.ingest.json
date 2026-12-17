@@ -1,0 +1,191 @@
+{
+  "id": "n_autosport_20261216_084376801c",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "凯迪拉克 / 刑事调查了结",
+  "tags": [
+    "cadillac",
+    "mark-walter",
+    "twg-global",
+    "guggenheim-partners",
+    "delaware-life",
+    "group-1001",
+    "general-motors",
+    "budkowski",
+    "towriss",
+    "bottas",
+    "77",
+    "sec"
+  ],
+  "title": "凯迪拉克F1投资方在美国摆脱刑事调查",
+  "summary": "《华尔街日报》称，Guggenheim Partners与马克·沃尔特旗下保险公司已获正式通知，不再是联邦刑事欺诈调查的目标；此举解除资产冻结、保障资金流向其体育实体。TWG旗下金融公司涉及数十亿美元贷款的民事与SEC调查仍在继续，领队布德科夫斯基此前保证车队运营与2027年赛车研发未受影响",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s1200/sergio-perez-cadillac-racing.webp",
+  "published_at": "2026-12-16T16:53:58+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "凯迪拉克F1的股东马克·沃尔特，已经不再是其旗下保险公司之间存在潜在欺诈行为这一调查的对象。\n\n今年9月，美国佛罗里达州南区联邦地区法院受理了一起针对这位66岁美国人的集体诉讼。\n\n该起诉书指控，沃尔特利用自己名下的机构——TWG Global，以及特拉华人寿保险（Delaware Life Insurance）和Group 1001——实施了一套方案，目的是掩盖联邦调查，并从投保人的资金中转移金钱。\n\n起诉书称，与他有关联的保险公司动用了年金投保人的资金，为一个更大的商业网络提供融资，使这位大亨得以收购体育俱乐部的股权。\n\n这些俱乐部包括洛杉矶道奇队（棒球）和洛杉矶湖人队（篮球）；此后他经由TWG进军赛车运动，与通用汽车合作创建了凯迪拉克F1车队。\n\n这不可避免地给这家美国车队带来了不确定性。但据《华尔街日报》报道，沃尔特担任CEO的Guggenheim Partners以及他的几家保险公司已正式获通知：在联邦当局进行的那起刑事欺诈调查中，它们不再是目标，也不再是调查对象。\n\n瓦尔特里·博塔斯（凯迪拉克车队）\n\n图片来源：Guido De Bortoli / LAT Images via Getty Images\n\n近期，TWG Global旗下受控的那些金融公司收到了美国曼哈顿联邦检察官办公室的函件，函中说明检方与美国证券交易委员会（SEC）围绕潜在数十亿美元贷款及金融关联展开的调查仍在继续。\n\n不过，正是刑事调查的了结，取消了对这些公司的任何资产冻结，并由此保障了资金流向其旗下的体育实体。\n\n2027年之前的凯迪拉克F1财务与运营支撑\n\n就在12月初，凯迪拉克车队领队马尔钦·布德科夫斯基还不得不站出来，平息有关2027年赛车研发可能受预算影响的猜测。\n\n当时这位高管强调，他与TWG赛车运动业务负责人丹·陶里斯以及董事会之间的内部沟通是完全透明的，并保证车队一切照常运转。\n\n「从我这一边看，我拥有运营车队所需的预算，也拥有我在招聘、投入和建设方面需要做的那些事情所需的预算。」布德科夫斯基说。\n\n「我们已经开始赛车的制造阶段，我们的第一台底盘已进入收尾。从这个角度看，没有任何事情在影响它。我需要董事会做决定时，就能拿到我需要的决定。对我来说，此事的影响是零。」",
+    "nodes": [
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s1200/sergio-perez-cadillac-racing.webp",
+          "alt": "Motorsport.com配图",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "凯迪拉克F1的股东马克·沃尔特，已经不再是其旗下保险公司之间存在潜在欺诈行为这一调查的对象。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "今年9月，美国佛罗里达州南区联邦地区法院受理了一起针对这位66岁美国人的集体诉讼。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "该起诉书指控，沃尔特利用自己名下的机构——TWG Global，以及特拉华人寿保险（Delaware Life Insurance）和Group 1001——实施了一套方案，目的是掩盖联邦调查，并从投保人的资金中转移金钱。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "起诉书称，与他有关联的保险公司动用了年金投保人的资金，为一个更大的商业网络提供融资，使这位大亨得以收购体育俱乐部的股权。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "这些俱乐部包括洛杉矶道奇队（棒球）和洛杉矶湖人队（篮球）；此后他经由TWG进军赛车运动，与通用汽车合作创建了凯迪拉克F1车队。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "这不可避免地给这家美国车队带来了不确定性。但据《华尔街日报》报道，沃尔特担任CEO的Guggenheim Partners以及他的几家保险公司已正式获通知：在联邦当局进行的那起刑事欺诈调查中，它们不再是目标，也不再是调查对象。"
+          }
+        ]
+      },
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/mgl/6zoDZBk0/s1200/valtteri-bottas-cadillac-racin.webp",
+          "alt": "瓦尔特里·博塔斯（凯迪拉克车队）",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "瓦尔特里·博塔斯（凯迪拉克车队）"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "图片来源：Guido De Bortoli / LAT Images via Getty Images"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "近期，TWG Global旗下受控的那些金融公司收到了美国曼哈顿联邦检察官办公室的函件，函中说明检方与美国证券交易委员会（SEC）围绕潜在数十亿美元贷款及金融关联展开的调查仍在继续。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "不过，正是刑事调查的了结，取消了对这些公司的任何资产冻结，并由此保障了资金流向其旗下的体育实体。"
+          }
+        ]
+      },
+      {
+        "name": "h2",
+        "children": [
+          {
+            "type": "text",
+            "text": "2027年之前的凯迪拉克F1财务与运营支撑"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "就在12月初，凯迪拉克车队领队马尔钦·布德科夫斯基还不得不站出来，平息有关2027年赛车研发可能受预算影响的猜测。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "当时这位高管强调，他与TWG赛车运动业务负责人丹·陶里斯以及董事会之间的内部沟通是完全透明的，并保证车队一切照常运转。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "「从我这一边看，我拥有运营车队所需的预算，也拥有我在招聘、投入和建设方面需要做的那些事情所需的预算。」布德科夫斯基说。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "「我们已经开始赛车的制造阶段，我们的第一台底盘已进入收尾。从这个角度看，没有任何事情在影响它。我需要董事会做决定时，就能拿到我需要的决定。对我来说，此事的影响是零。」"
+          }
+        ]
+      }
+    ]
+  }
+}
