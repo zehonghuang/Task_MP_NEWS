@@ -1,47 +1,63 @@
 {
     "source":  "https://www.motorsport.com/f1/news/",
-    "fetched_at":  "2026-12-17T16:46:52+08:00",
-    "count":  10,
+    "fetched_at":  "2026-12-18T10:04:54+08:00",
+    "count":  14,
     "urls":  [
                  {
-                     "url":  "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/",
-                     "text":  "Ferrari CEO explains Fred Vasseur\u0027s exit as F1 team boss Formula 1 F1 Formula 1 15 h Ferrari CEO explains Fred Vasseur\u0027s exit as F1 team boss"
+                     "url":  "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/",
+                     "text":  "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car Formula 1 F1 Formula 1 6 h Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/",
-                     "text":  "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\" Formula 1 F1 Formula 1 15 h What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\""
+                     "url":  "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/",
+                     "text":  "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit Formula 1 F1 Formula 1 7 h Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/",
-                     "text":  "Ferrari reveals name and launch date for 2027 F1 car Formula 1 F1 Formula 1 15 h Ferrari reveals name and launch date for 2027 F1 car"
+                     "url":  "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/",
+                     "text":  "How a grandfather\u0027s F1 surprise kept getting bigger: \"Best present I\u0027ve ever had\" Formula 1 F1 Formula 1 8 h How a grandfather\u0027s F1 surprise kept getting bigger: \"Best present I\u0027ve ever had\""
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/",
-                     "text":  "Cadillac F1 owners cleared from criminal investigation in United States Formula 1 F1 Formula 1 15 h Cadillac F1 owners cleared from criminal investigation in United States"
+                     "url":  "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/",
+                     "text":  "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles Formula 1 F1 Formula 1 8 h Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/",
-                     "text":  "Lando Norris: Mercedes will remain the team to beat in F1 2027 Formula 1 F1 Formula 1 17 h Lando Norris: Mercedes will remain the team to beat in F1 2027"
+                     "url":  "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/",
+                     "text":  "Max Verstappen moved to tears by Gianpiero Lambiase farewell video Formula 1 F1 Formula 1 9 h Max Verstappen moved to tears by Gianpiero Lambiase farewell video"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/",
-                     "text":  "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari Formula 1 F1 Formula 1 19 h Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari"
+                     "url":  "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/",
+                     "text":  "Former F1 driver Adrian Sutil\u0027s fraud trial opens over alleged double-financing of hypercars Formula 1 F1 Formula 1 9 h Former F1 driver Adrian Sutil\u0027s fraud trial opens over alleged double-financing of hypercars"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/",
-                     "text":  "Toto Wolff dislikes team orders: “That shines a shadow onto a championship” Formula 1 F1 Formula 1 21 h Toto Wolff dislikes team orders: “That shines a shadow onto a championship”"
+                     "url":  "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/",
+                     "text":  "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\" Formula 1 F1 Formula 1 10 h Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\""
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/",
-                     "text":  "Why Ferrari\u0027s deficit in F1 is not just about power Formula 1 F1 Formula 1 23 h Why Ferrari\u0027s deficit in F1 is not just about power"
+                     "url":  "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/",
+                     "text":  "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari Formula 1 F1 Formula 1 12 h Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/",
-                     "text":  "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes Formula 1 F1 Formula 1 1 d Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes"
+                     "url":  "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/",
+                     "text":  "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit Formula 1 F1 Formula 1 13 h Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/",
-                     "text":  "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit Formula 1 F1 Formula 1 1 d Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit"
+                     "url":  "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/",
+                     "text":  "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen\u0027s Abu Dhabi 2021 title Formula 1 F1 Formula 1 13 h Gianpiero Lambiase had \"given up all hope\" before Max Verstappen\u0027s Abu Dhabi 2021 title"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/",
+                     "text":  "Will Audi’s 2027 F1 season actually be a write-off? Formula 1 F1 Formula 1 14 h Will Audi’s 2027 F1 season actually be a write-off?"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/",
+                     "text":  "Inside Ferrari\u0027s intriguing Christmas lunch as F1 team boss search ramps up Formula 1 Formula 1 14 h Inside Ferrari\u0027s intriguing Christmas lunch as F1 team boss search ramps up"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/",
+                     "text":  "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff Formula 1 F1 Formula 1 14 h John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/",
+                     "text":  "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner Formula 1 F1 Formula 1 15 h Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner"
                  }
              ]
 }

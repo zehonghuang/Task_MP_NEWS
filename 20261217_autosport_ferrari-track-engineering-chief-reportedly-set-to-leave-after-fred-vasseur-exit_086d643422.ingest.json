@@ -1,0 +1,144 @@
+{
+  "id": "n_autosport_20261217_086d643422",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "法拉利 / 赛道工程主管将走",
+  "tags": [
+    "togninalli",
+    "ferrari",
+    "vasseur",
+    "hamilton",
+    "44",
+    "leclerc",
+    "16",
+    "track-engineering",
+    "autoracer",
+    "vigna"
+  ],
+  "title": "传法拉利赛道工程主管托尼亚纳利将在瓦塞尔离职后离开",
+  "summary": "意大利媒体AutoRacer称，法拉利赛道工程主管托尼亚纳利预计离职，公告可能等新领队到位或到明年；报道称他与汉密尔顿等车手近年多有分歧，且瓦塞尔12月14日离任后他几乎没有留任2027的迹象",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s1200/charles-leclerc-ferrari-lewis-a10883475-b704-2.webp",
+  "published_at": "2026-12-17T12:58:12+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "据意大利媒体AutoRacer报道，马泰奥·托尼亚纳利预计将离开他在法拉利担任的赛道工程主管职务。\n\n这家意大利刊物表示，官方公告可能会等到新任车队领队到位，或者拖到新年之后。\n\n托尼亚纳利是法拉利每个比赛周末在现场资历最深的工程师，统管两辆赛车背后的工作小组。他2005年从这家马拉内罗车队的远程车库起步，2008年以车辆动力学工程师身份加入车队，2015年起执掌赛道工程部。\n\n报道称，托尼亚纳利近几个赛季与法拉利车手有过若干分歧，其中最主要的对象是七届世界冠军刘易斯·汉密尔顿。\n\n局面被认为在周一车队领队弗雷德·瓦塞尔请辞、CEO贝内代托·维尼亚以临时负责人身份接手之后发生了变化。报道指出，自这位法国人离任以来，托尼亚纳利几乎没有得到自己2027年会继续留任的迹象。\n\n马泰奥·托尼亚纳利——法拉利赛道工程主管\n\n图片来源：Ferrari\n\n一年前，正是托尼亚纳利出面淡化了与汉密尔顿不和的传闻——那是在一场未胜的2025赛季收官之后。他承认双方都低估了汉密尔顿适应新车队需要多长时间，但也主张这些问题被夸大了。\n\n「你们从外面看到的景象，比实际情况要糟糕得多。」托尼亚纳利当时对Autosport表示。「我们与刘易斯的关系、我们与刘易斯一起建设起来的东西，是非常积极的。他在同一支车队、同一批人中间待了10年，而仅仅10个月之后，我们已经和他有了非常、非常牢固的联结。」\n\n法拉利在2026赛季确实向前迈了一步，拿到车队锦标赛亚军并赢下两场比赛，汉密尔顿与夏尔·勒克莱尔各胜一场。",
+    "nodes": [
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s1200/charles-leclerc-ferrari-lewis-a10883475-b704-2.webp",
+          "alt": "Motorsport.com配图",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "据意大利媒体AutoRacer报道，马泰奥·托尼亚纳利预计将离开他在法拉利担任的赛道工程主管职务。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "这家意大利刊物表示，官方公告可能会等到新任车队领队到位，或者拖到新年之后。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "托尼亚纳利是法拉利每个比赛周末在现场资历最深的工程师，统管两辆赛车背后的工作小组。他2005年从这家马拉内罗车队的远程车库起步，2008年以车辆动力学工程师身份加入车队，2015年起执掌赛道工程部。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "报道称，托尼亚纳利近几个赛季与法拉利车手有过若干分歧，其中最主要的对象是七届世界冠军刘易斯·汉密尔顿。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "局面被认为在周一车队领队弗雷德·瓦塞尔请辞、CEO贝内代托·维尼亚以临时负责人身份接手之后发生了变化。报道指出，自这位法国人离任以来，托尼亚纳利几乎没有得到自己2027年会继续留任的迹象。"
+          }
+        ]
+      },
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/mgl/6lmdloK0/s1200/matteo-togninalli-ferrari-head.webp",
+          "alt": "马泰奥·托尼亚纳利——法拉利赛道工程主管",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "马泰奥·托尼亚纳利——法拉利赛道工程主管"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "图片来源：Ferrari"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "一年前，正是托尼亚纳利出面淡化了与汉密尔顿不和的传闻——那是在一场未胜的2025赛季收官之后。他承认双方都低估了汉密尔顿适应新车队需要多长时间，但也主张这些问题被夸大了。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "「你们从外面看到的景象，比实际情况要糟糕得多。」托尼亚纳利当时对Autosport表示。「我们与刘易斯的关系、我们与刘易斯一起建设起来的东西，是非常积极的。他在同一支车队、同一批人中间待了10年，而仅仅10个月之后，我们已经和他有了非常、非常牢固的联结。」"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "法拉利在2026赛季确实向前迈了一步，拿到车队锦标赛亚军并赢下两场比赛，汉密尔顿与夏尔·勒克莱尔各胜一场。"
+          }
+        ]
+      }
+    ]
+  }
+}

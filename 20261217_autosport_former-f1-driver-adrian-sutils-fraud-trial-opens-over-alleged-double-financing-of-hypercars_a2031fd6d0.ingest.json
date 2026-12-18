@@ -1,0 +1,161 @@
+{
+  "id": "n_autosport_20261217_a2031fd6d0",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "苏蒂尔 / 欺诈案开庭",
+  "tags": [
+    "sutil",
+    "force-india",
+    "sauber",
+    "fraud-trial",
+    "stuttgart",
+    "hypercars",
+    "double-financing",
+    "leasing",
+    "legal-case"
+  ],
+  "title": "前F1车手苏蒂尔欺诈案开庭：被指将超跑重复融资",
+  "summary": "苏蒂尔周三在斯图加特地方法院受审，检方以加重诈骗与挪用资金起诉，指认其在2020年11月至2025年10月间对超跑重复融资或私自出售、共60起挪用指控；律师称其为跨境租赁纠纷，若定罪预计面临四到六年刑期",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s1200/adrian-sutil-force-india-f1-vj-a10883524-b708-2.webp",
+  "published_at": "2026-12-17T16:17:38+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "前F1车手阿德里安·苏蒂尔的庭审周三在斯图加特地方法院开庭，这位43岁的车手于2025年被捕。\n\n检方以加重诈骗罪和挪用资金罪对他提起指控，两项罪名据称均为与他人共同实施。据德新社报道，起诉书所列的案件涵盖2020年11月至2025年10月期间的60起挪用资金行为。\n\n这位德国车手在2014年底结束职业生涯后，通过设在德国和瑞士的公司买卖超级跑车。检方指控，新冠疫情期间需求与车价双双回落，令他难以继续支付由瑞士银行和租赁公司融资的车款。\n\n起诉书称，随后他与其他嫌疑人又从德国的放款机构处就其中许多车辆再次融资，或者干脆把它们卖掉，而最初的资方对此毫不知情。文件把这套做法形容为一个「滚动式系统」（据德语译出），涉及超过一半的车辆库存。\n\n阿德里安·苏蒂尔驾驶印度力量VJM02进站\n\n图片来源：Sutton Images\n\n苏蒂尔的律师卡尔斯滕·兰特表示，完整的陈述意见将在1月提交，并说（据德语译出）：「不过基本情况确实如此：有车辆被重复融资，或者是在售出之后很晚才从租赁协议中解押。」\n\n他说，这样做是为了应对现金需求，而苏蒂尔本意是打算偿清自己的债务。\n\n此前，曾在2025年12月担任苏蒂尔代理律师的迪尔克·施密茨表示，这位前索伯车队车手否认所有指控。\n\n「在他看来，第三方并未遭受任何经济损失。这些指控涉及国际性和跨境的租赁合同与担保协议，而这些在不同国家的法律标准下会得到不同评判、得出不同结论。」施密茨说（据德语译出）。\n\n施密茨还曾说，苏蒂尔本人也是刑事案件的受害者——他声称在收到勒索威胁后，苏蒂尔停在摩纳哥车库里价值约1700万欧元的9辆车被人弄走。\n\n预计如果罪名成立，苏蒂尔将面临四到六年的刑期。",
+    "nodes": [
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/amp/0oOMPg10/s1200/adrian-sutil-force-india-f1-vj-a10883524-b708-2.webp",
+          "alt": "Motorsport.com配图",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "前F1车手阿德里安·苏蒂尔的庭审周三在斯图加特地方法院开庭，这位43岁的车手于2025年被捕。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "检方以加重诈骗罪和挪用资金罪对他提起指控，两项罪名据称均为与他人共同实施。据德新社报道，起诉书所列的案件涵盖2020年11月至2025年10月期间的60起挪用资金行为。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "这位德国车手在2014年底结束职业生涯后，通过设在德国和瑞士的公司买卖超级跑车。检方指控，新冠疫情期间需求与车价双双回落，令他难以继续支付由瑞士银行和租赁公司融资的车款。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "起诉书称，随后他与其他嫌疑人又从德国的放款机构处就其中许多车辆再次融资，或者干脆把它们卖掉，而最初的资方对此毫不知情。文件把这套做法形容为一个「滚动式系统」（据德语译出），涉及超过一半的车辆库存。"
+          }
+        ]
+      },
+      {
+        "name": "img",
+        "attrs": {
+          "src": "https://cdn-1.motorsport.com/images/mgl/2d1rGaeY/s1200/adrian-sutil-force-india-f1-vj.webp",
+          "alt": "阿德里安·苏蒂尔驾驶印度力量VJM02进站",
+          "mode": "widthFix",
+          "style": "width:100%;display:block;"
+        }
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "阿德里安·苏蒂尔驾驶印度力量VJM02进站"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "图片来源：Sutton Images"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "苏蒂尔的律师卡尔斯滕·兰特表示，完整的陈述意见将在1月提交，并说（据德语译出）：「不过基本情况确实如此：有车辆被重复融资，或者是在售出之后很晚才从租赁协议中解押。」"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "他说，这样做是为了应对现金需求，而苏蒂尔本意是打算偿清自己的债务。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "此前，曾在2025年12月担任苏蒂尔代理律师的迪尔克·施密茨表示，这位前索伯车队车手否认所有指控。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "「在他看来，第三方并未遭受任何经济损失。这些指控涉及国际性和跨境的租赁合同与担保协议，而这些在不同国家的法律标准下会得到不同评判、得出不同结论。」施密茨说（据德语译出）。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "施密茨还曾说，苏蒂尔本人也是刑事案件的受害者——他声称在收到勒索威胁后，苏蒂尔停在摩纳哥车库里价值约1700万欧元的9辆车被人弄走。"
+          }
+        ]
+      },
+      {
+        "name": "p",
+        "children": [
+          {
+            "type": "text",
+            "text": "预计如果罪名成立，苏蒂尔将面临四到六年的刑期。"
+          }
+        ]
+      }
+    ]
+  }
+}
