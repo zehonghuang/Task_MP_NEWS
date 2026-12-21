@@ -1,0 +1,160 @@
+{
+  "id": "n_autosport_20261218_126815f610",
+  "layout_code": "STANDARD",
+  "type_code": "TECH",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "凯迪拉克 / 2030自研V8",
+  "tags": ["cadillac", "gm", "twg", "ferrari", "towriss", "reuss", "powerunit", "2030"],
+  "title": "凯迪拉克F1车队动力单元工厂启用，为2030年V8规则打造美国自产引擎",
+  "summary": "通用汽车与凯迪拉克F1车队控股股东TWG成立合资公司GM Performance Power Units，在北卡罗来纳州Concord启用美国首座全厂级F1动力单元工厂：238000平方英尺、9台引擎台架、6个部件试验台。通用将于2030年成为F1第六家动力单元制造商，届时规则改用2.1升涡轮增压V8；在此之前凯迪拉克将继续使用法拉利客户动力单元至2029年。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s1200/general-motors-performance-pow-2.webp",
+  "published_at": "2026-12-18T19:58:50+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "通用汽车发布了GM Performance Power Units（GMPPU），这是制造商与凯迪拉克F1车队控股股东TWG之间的合资企业，将为2030年规则打造厂队引擎。\n\n这座工厂位于北卡罗来纳州康科德，紧邻通用的夏洛特技术中心，面积23.8万平方英尺。通用称它是美国第一座同类设施，「把打造一支完整厂队所需要的人员、工具以及先进的测试与制造能力集中到了一起」。\n\n这座新工厂是对康科德当地另一处已有动力单元设施的补充，许多核心职能将迁往新厂，包括动力单元组装、台架运行、标定、测试规划与分析。\n\n该建筑配备9台发动机台架、6个部件试验台、一个电池测试实验室、一个开发用机加工车间，以及发动机和能量回收系统（ERS）的装配区。\n\n图片来源：General Motors\n\n通用汽车总裁马克·罗伊斯在接受采访时表示：「凯迪拉克的F1项目是通用的一项长期承诺，而这座新工厂让这份承诺变得具体可见。它为GMPPU团队提供了一个专门的家，紧邻我们更广泛的工程与赛车社区，伴随项目持续发展。\n\n「这项投资巩固了凯迪拉克在F1的根基，也让我们有位置在2030赛季把一套世界级的、美国制造的V8动力单元装进自己的赛车里。」\n\n凯迪拉克F1首席执行官丹·陶里斯补充道：「GMPPU是凯迪拉克长期野心中的关键一环——成为一支完全整合的美国厂队，而『Defender』的启用是把这一愿景变为现实的重要一步。我们对自己共同取得的进展感到自豪，同时专注在完成剩下的工作。」\n\n通用汽车性能动力单元工厂的发动机台架\n\n图片来源：General Motors\n\n2030年，通用将成为F1的第六家动力单元制造商。那一年F1将改用更轻的2.1升涡轮增压V8动力单元，并配备简化的ERS系统。作为成为正式引擎供应商这一扩张过程的一部分，GMPPU的员工数将在1月前从325人增加到350人。\n\n2026年首秀的凯迪拉克目前使用的是法拉利的客户动力单元，并将把这份协议延续到2029年，以过渡到新的规则周期。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s1200/general-motors-performance-pow-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "通用汽车发布了GM Performance Power Units（GMPPU），这是制造商与凯迪拉克F1车队控股股东TWG之间的合资企业，将为2030年规则打造厂队引擎。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这座工厂位于北卡罗来纳州康科德，紧邻通用的夏洛特技术中心，面积23.8万平方英尺。通用称它是美国第一座同类设施，「把打造一支完整厂队所需要的人员、工具以及先进的测试与制造能力集中到了一起」。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这座新工厂是对康科德当地另一处已有动力单元设施的补充，许多核心职能将迁往新厂，包括动力单元组装、台架运行、标定、测试规划与分析。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "该建筑配备9台发动机台架、6个部件试验台、一个电池测试实验室、一个开发用机加工车间，以及发动机和能量回收系统（ERS）的装配区。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/6b8Z4QE2/s1200/general-motors-performance-pow.webp",
+        "alt": "通用汽车性能动力单元工厂外观",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：General Motors"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "通用汽车总裁马克·罗伊斯在接受采访时表示：「凯迪拉克的F1项目是通用的一项长期承诺，而这座新工厂让这份承诺变得具体可见。它为GMPPU团队提供了一个专门的家，紧邻我们更广泛的工程与赛车社区，伴随项目持续发展。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「这项投资巩固了凯迪拉克在F1的根基，也让我们有位置在2030赛季把一套世界级的、美国制造的V8动力单元装进自己的赛车里。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "凯迪拉克F1首席执行官丹·陶里斯补充道：「GMPPU是凯迪拉克长期野心中的关键一环——成为一支完全整合的美国厂队，而『Defender』的启用是把这一愿景变为现实的重要一步。我们对自己共同取得的进展感到自豪，同时专注在完成剩下的工作。」"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/6O7zvQm6/s1200/engine-dyno-at-the-general-mot.webp",
+        "alt": "通用汽车性能动力单元工厂的发动机台架",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "通用汽车性能动力单元工厂的发动机台架"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：General Motors"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "2030年，通用将成为F1的第六家动力单元制造商。那一年F1将改用更轻的2.1升涡轮增压V8动力单元，并配备简化的ERS系统。作为成为正式引擎供应商这一扩张过程的一部分，GMPPU的员工数将在1月前从325人增加到350人。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "2026年首秀的凯迪拉克目前使用的是法拉利的客户动力单元，并将把这份协议延续到2029年，以过渡到新的规则周期。"
+        }
+      ]
+    }
+  ]
+  }
+}

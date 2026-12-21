@@ -1,63 +1,151 @@
 {
     "source":  "https://www.motorsport.com/f1/news/",
-    "fetched_at":  "2026-12-18T10:04:54+08:00",
-    "count":  14,
+    "fetched_at":  "2026-12-21T11:43:42+08:00",
+    "count":  36,
     "urls":  [
                  {
-                     "url":  "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/",
-                     "text":  "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car Formula 1 F1 Formula 1 6 h Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car"
+                     "url":  "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/",
+                     "text":  "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine Formula 1 F1 Formula 1 3 h Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/",
-                     "text":  "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit Formula 1 F1 Formula 1 7 h Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit"
+                     "url":  "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/",
+                     "text":  "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season Formula 1 F1 Formula 1 11 h Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/",
-                     "text":  "How a grandfather\u0027s F1 surprise kept getting bigger: \"Best present I\u0027ve ever had\" Formula 1 F1 Formula 1 8 h How a grandfather\u0027s F1 surprise kept getting bigger: \"Best present I\u0027ve ever had\""
+                     "url":  "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/",
+                     "text":  "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role Formula 1 F1 Formula 1 12 h Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/",
-                     "text":  "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles Formula 1 F1 Formula 1 8 h Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles"
+                     "url":  "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/",
+                     "text":  "Oscar Piastri under \"no illusion\" McLaren\u0027s 2027 F1 car will \"magically solve all my problems\" Formula 1 F1 Formula 1 13 h Oscar Piastri under \"no illusion\" McLaren\u0027s 2027 F1 car will \"magically solve all my problems\""
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/",
-                     "text":  "Max Verstappen moved to tears by Gianpiero Lambiase farewell video Formula 1 F1 Formula 1 9 h Max Verstappen moved to tears by Gianpiero Lambiase farewell video"
+                     "url":  "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/",
+                     "text":  "Why Martin Brundle names Ayrton Senna as greatest F1 driver Formula 1 F1 Formula 1 14 h Why Martin Brundle names Ayrton Senna as greatest F1 driver"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524/",
-                     "text":  "Former F1 driver Adrian Sutil\u0027s fraud trial opens over alleged double-financing of hypercars Formula 1 F1 Formula 1 9 h Former F1 driver Adrian Sutil\u0027s fraud trial opens over alleged double-financing of hypercars"
+                     "url":  "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/",
+                     "text":  "2027 Formula 1 pre-season testing: All dates, details and key information Formula 1 F1 Formula 1 14 h 2027 Formula 1 pre-season testing: All dates, details and key information"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/jeremy-clarkson-says-lewis-hamilton-seems-to-get-his-opinions-from-an-algorithm/10883520/",
-                     "text":  "Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\" Formula 1 F1 Formula 1 10 h Jeremy Clarkson says Lewis Hamilton \"seems to get his opinions from an algorithm\""
+                     "url":  "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/",
+                     "text":  "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn\u0027t happen Formula 1 F1 Formula 1 14 h Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn\u0027t happen"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/",
-                     "text":  "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari Formula 1 F1 Formula 1 12 h Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari"
+                     "url":  "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/",
+                     "text":  "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher\u0027s work ethic set him apart Formula 1 F1 Formula 1 15 h Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher\u0027s work ethic set him apart"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/",
-                     "text":  "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit Formula 1 F1 Formula 1 13 h Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit"
+                     "url":  "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/",
+                     "text":  "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit Formula 1 F1 Formula 1 15 h Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/",
-                     "text":  "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen\u0027s Abu Dhabi 2021 title Formula 1 F1 Formula 1 13 h Gianpiero Lambiase had \"given up all hope\" before Max Verstappen\u0027s Abu Dhabi 2021 title"
+                     "url":  "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/",
+                     "text":  "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team Formula 1 F1 Formula 1 16 h Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/",
-                     "text":  "Will Audi’s 2027 F1 season actually be a write-off? Formula 1 F1 Formula 1 14 h Will Audi’s 2027 F1 season actually be a write-off?"
+                     "url":  "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/",
+                     "text":  "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027 Formula 1 F1 Formula 1 18 h Three things Ferrari’s CEO wants the Scuderia to improve on in 2027"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/",
-                     "text":  "Inside Ferrari\u0027s intriguing Christmas lunch as F1 team boss search ramps up Formula 1 Formula 1 14 h Inside Ferrari\u0027s intriguing Christmas lunch as F1 team boss search ramps up"
+                     "url":  "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/",
+                     "text":  "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems Formula 1 F1 Formula 1 1 d Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/",
-                     "text":  "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff Formula 1 F1 Formula 1 14 h John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff"
+                     "url":  "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/",
+                     "text":  "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison Formula 1 Formula 1 1 d Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/",
-                     "text":  "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner Formula 1 F1 Formula 1 15 h Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner"
+                     "url":  "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/",
+                     "text":  "Cadillac opens factory for F1 2030 V8 engines Formula 1 Formula 1 2 d Cadillac opens factory for F1 2030 V8 engines"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/",
+                     "text":  "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola Formula 1 F1 Formula 1 1 d 20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/",
+                     "text":  "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\" Formula 1 F1 Formula 1 1 d \"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\""
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/",
+                     "text":  "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him Formula 1 F1 Formula 1 1 d Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/",
+                     "text":  "Otmar Szafnauer questions Ferrari\u0027s handling of Fred Vasseur\u0027s shock F1 exit Formula 1 F1 Formula 1 1 d Otmar Szafnauer questions Ferrari\u0027s handling of Fred Vasseur\u0027s shock F1 exit"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/",
+                     "text":  "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\" Formula 1 F1 Formula 1 1 d Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\""
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/kimi-antonellis-first-autograph-as-f1-world-champion-goes-on-a-one-of-one-topps-card/10883905/",
+                     "text":  "Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card Formula 1 F1 Formula 1 1 d Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/",
+                     "text":  "George Russell teases January reveal for \"summery\" new car he came up with in 2023 Formula 1 F1 Formula 1 1 d George Russell teases January reveal for \"summery\" new car he came up with in 2023"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/",
+                     "text":  "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored Formula 1 F1 Formula 1 1 d Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/",
+                     "text":  "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run Formula 1 F1 Formula 1 2 d Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/",
+                     "text":  "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat Formula 1 F1 Formula 1 2 d Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/",
+                     "text":  "Red Bull adds another Dutch talent to its F1 junior programme Formula 1 F1 Formula 1 2 d Red Bull adds another Dutch talent to its F1 junior programme"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/",
+                     "text":  "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc Formula 1 F1 Formula 1 2 d Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/",
+                     "text":  "Why Ferrari feels its final F1 upgrade was \u0027unnecessary\u0027 and could cost the team in 2027 Formula 1 F1 Formula 1 2 d Why Ferrari feels its final F1 upgrade was \u0027unnecessary\u0027 and could cost the team in 2027"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/",
+                     "text":  "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase Formula 1 F1 Formula 1 2 d Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/",
+                     "text":  "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge Formula 1 F1 Formula 1 2 d Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/",
+                     "text":  "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive Formula 1 F1 Formula 1 2 d Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/how-a-hidden-doctors-stethoscope-gave-mclaren-a-boost-in-f1s-refuelling-era/10883709/",
+                     "text":  "How a hidden doctor\u0027s stethoscope gave McLaren a boost in F1\u0027s refuelling era Formula 1 F1 Formula 1 2 d How a hidden doctor\u0027s stethoscope gave McLaren a boost in F1\u0027s refuelling era"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/",
+                     "text":  "Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role Formula 1 F1 Formula 1 2 d Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/toto-wolff-regulation-naysayers-got-quieter-during-2026-f1-season/10883673/",
+                     "text":  "Toto Wolff: Regulation \"naysayers got quieter\" during 2026 F1 season Formula 1 F1 Formula 1 2 d Toto Wolff: Regulation \"naysayers got quieter\" during 2026 F1 season"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/",
+                     "text":  "Fred Vasseur breaks silence after Ferrari exit with message to Tifosi Formula 1 F1 Formula 1 2 d Fred Vasseur breaks silence after Ferrari exit with message to Tifosi"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/",
+                     "text":  "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen Formula 1 F1 Formula 1 2 d Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/",
+                     "text":  "Key Ferrari F1 engineer Matteo Togninalli departs Maranello Formula 1 F1 Formula 1 2 d Key Ferrari F1 engineer Matteo Togninalli departs Maranello"
                  }
              ]
 }
