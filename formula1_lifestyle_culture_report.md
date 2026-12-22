@@ -1,8 +1,8 @@
 # F1 Lifestyle & Culture 栏目全文中译入库 · 验收报告
 
 - 任务依据：`TASK_formula1_lifestyle_culture_pipeline.md`（入口索引 `TASK_mp_news_tasks_index.md`）
-- 执行完成时间：首批 10 篇 2026-11-10；往前 30 篇批次 2026-11-12（Asia/Shanghai，验收明细见 §7）
-- 栏目快照：`formula1_lifestyle_culture_state.json`，fetched_at = 2026-11-09T15:37:55+08:00，来源 `https://www.formula1.com/en/latest/tags/lifestyle-culture.4R2e2KAaQF8RBPPy7GeeL7`，count=10 与 urls 数一致
+- 执行完成时间：首批 10 篇 2026-11-10；往前 30 篇批次 2026-11-12；增量 1 篇 2026-11-19；最新 10 条中的新增 8 篇 2026-12-21（Asia/Shanghai，验收明细见 §7/§8/§9）
+- 栏目快照：`formula1_lifestyle_culture_state.json`，最近一次刷新 fetched_at = 2026-12-21T14:10:05+08:00、count=10（首批原快照为 2026-11-09T15:37:55+08:00），来源 `https://www.formula1.com/en/latest/tags/lifestyle-culture.4R2e2KAaQF8RBPPy7GeeL7`，count 与 urls 数一致
 
 ## 1. 约束执行情况
 
@@ -168,3 +168,85 @@
 4. **取值依据**：layout_code=FEATURE 依据栏目卡 `articleType="Feature"`；type_code=PADDOCK；文中车手号经 `session-results?latest=1`（session_key 11412）核实，非现役车手（Crawford/Button/Hawkins/de la Rosa）不配号。
 5. **累计**：f1 双文件 40 组（首批 10 + 往前 30 + 本批 1，含既有汉密尔顿篇）；状态快照三份（10 + 30 + 1）。
 6. **Git**：经用户授权，本批双文件、状态快照与本报告 §8 已于 2026-11-19 commit（`5a60c81`）并 push 至 `origin/feature/f1-lifestyle-culture`。
+
+## 9. 最新 10 条增量批验收（新增 8 篇，2026-12-21 完成）
+
+### 9.1 范围与快照
+- 栏目列表重扫并覆盖状态文件 `formula1_lifestyle_culture_state.json`：fetched_at = 2026-12-21T14:10:05+08:00，count=10，来源 `https://www.formula1.com/en/latest/tags/lifestyle-culture.4R2e2KAaQF8RBPPy7GeeL7`（快照即最新状态，非消费队列，按 §规范第 55 行保留全部 10 条 urls）。
+- 远端全量分页扫描 `GET /api/v1/mp/news`（page_size=50）得 **total=1049**，其中 `n_f1_` 前缀 41 条；按 SHA1(canonical URL) 前 10 位比对 10 条快照：
+  - **a09 padel 篇**（sha10 `6e5b7ecbc0`）命中既有 `n_f1_20261113_6e5b7ecbc0`（§8 已入库）；
+  - **a10 Hamilton 第 400 场篇**（sha10 `fe848630b4`）命中既有 `n_f1_20261108_fe848630b4`（§2 #1，main 既有记录，本地无副本）；
+  - 两篇均跳过（不重复生成、不重复 POST）。其余 **8 条（a01–a08）远端 sha10 零命中**，且逐条 `GET /api/v1/mp/news/{id}` 均返回 HTTP 404 `{"ok":false,"error":"news_not_found"}`，确认全新条目后进入全流程。
+- 详情页 HTML 10 份（a01–a10 全量落盘，a09/a10 仅作去重取证，不生成双文件）、结构化抽取件、图片校验与校验脚本均位于 `%TEMP%\f1lifestyle\`（`html12\` 10 件、`extract12\`、`dump12\`、`imgcheck12.json`），未污染工作区。
+
+### 9.2 约束执行
+- **禁止 WebFetch**：遵守。列表页、10 个详情页 HTML、图片可达性（GET + Range）、车号接口、ingest/详情/列表接口全部经本地 python（urllib）脚本访问，无一次 WebFetch/浏览器抓取工具调用。
+- **翻译禁用翻译平台 API**：遵守。8 篇译文均为逐句人工（模型）直译，未调用任何翻译接口；首现专名按规范保留英文原词并控制连续英文词数。
+- **现役车手 slug 必配车号**：车号表本批更新为 `numbers12.json`（`session-results?latest=1`，**session_key=11436**，22 人），含 newey 时代新面孔（antonelli/12、piastri/81、norris/1、lawson/30、bearman/87、colapinto/43、hadjar/6、camara/51、lindblad/41、bortoleto/5 等），替代首批沿用的 11412 表。
+- **id 日期取 Asia/Shanghai 墙钟日**：本批多篇 UTC/北京跨日（a05 北京 12-04 01:03、a06 北京 11-18 00:00、a07 北京 11-17 01:51、a08 北京 11-16 01:06），8 篇文件名/id 日期与 published_at(+08:00) 墙钟日逐篇核对一致，无跨日偏差。
+- **layout_code 取值依据（本批确立的取证口径）**：列表页内嵌埋点 JSON 解码后的 `contentPageType`（a03–a08：Feature/Interview）与列表卡 `articleType`（a01、a02：Feature）为可靠依据，统一映射 FEATURE；详情页 HTML 里出现的 `articleType` 经逐处上下文核对**全部属于 Next Up / 相关阅读推荐卡指向的其它文章**，不作本文依据（a03 一处即有 10 个此类值）。
+
+### 9.3 逐篇明细（栏目列表顺序，即发布时刻倒序，共 10 条）
+
+| # | 中文标题 | id / sha10 | published_at (+08:00) | layout/type | tag_text | 入库结果 |
+|---|----------|------------|------------------------|-------------|----------|----------|
+| a01 | 从赛车夹克到日常必备：时尚专家的 F1 圣诞心愿清单上都有什么？ | `n_f1_20261216_50af8a24e5` | 2026-12-16T23:18:29.914 | FEATURE / PADDOCK | F1 / 圣诞周边穿搭清单 | POST 成功 + 双通道复核通过 |
+| a02 | F1 拍卖史上最贵的座驾：迈凯伦 2027 赛季新车尚未落地已拍出超 900 万美元 | `n_f1_20261212_18028632c0` | 2026-12-12T00:46:09.020 | FEATURE / PADDOCK | McLaren / 拍卖价格盘点 | POST 成功 + 双通道复核通过 |
+| a03 | '时间与距离就是一切'——走进拍摄一场 F1 赛季收官战的庞大摄影行动 | `n_f1_20261211_ab020cb622` | 2026-12-11T23:03:30.158 | FEATURE / PADDOCK | Getty Images / 围场摄影运作 | POST 成功 + 双通道复核通过 |
+| a04 | F1 烧胎圈的艺术：兰多·诺里斯与刘易斯·汉密尔顿谈阿布扎比著名的庆祝 | `n_f1_20261206_7acf377a33` | 2026-12-06T19:59:20.081 | FEATURE / DRIVER | Norris & Hamilton / 烧胎圈庆祝 | POST 成功 + 双通道复核通过 |
+| a05 | 走进已成为赛季收官传统的 F1 车手晚宴：从刘易斯·汉密尔顿的点子到乔治·拉塞尔被整 | `n_f1_20261204_ab511c3570` | 2026-12-04T01:03:41.766 | FEATURE / DRIVER | Hamilton / 车手年度晚宴 | POST 成功 + 双通道复核通过 |
+| a06 | Sphere 是如何成为拉斯维加斯大奖赛的核心的 | `n_f1_20261118_d6f903fa06` | 2026-11-18T00:00:32.783 | FEATURE / PADDOCK | Sphere / 拉斯维加斯大奖赛之心 | POST 成功 + 双通道复核通过 |
+| a07 | '美国人正在变得更 F1'——特里·克鲁斯谈 F1 为何正在赢得美国 | `n_f1_20261117_432a612dcc` | 2026-11-17T01:51:08.496 | FEATURE / PADDOCK | Terry Crews / 美国 F1 热潮 | POST 成功 + 双通道复核通过 |
+| a08 | '那是我一生最好的经历之一'——马克·萨顿谈拍下安东内利的 F1 总冠军 | `n_f1_20261116_25c9fb6027` | 2026-11-16T01:06:24.718 | FEATURE / PADDOCK | Mark Sutton / 安东内利夺冠影像 | POST 成功 + 双通道复核通过 |
+| a09 | 为什么 F1 车手热爱板式网球：阿斯顿·马丁成为最新拥抱这项运动的车队 | `n_f1_20261113_6e5b7ecbc0` | 2026-11-13T22:40:07.211 | FEATURE / PADDOCK | — | 远端已存在（§8），跳过 POST |
+| a10 | 赛道之外：汉密尔顿第 400 场 F1 大奖赛首发 | `n_f1_20261108_fe848630b4` | 2026-11-08T17:10:34 | FEATURE / — | — | 远端已存在（§2 #1），跳过 POST |
+
+- 8 篇 `cover_url` 均为正文首图（`https://media.formula1.com/...` 原站地址，已提升至 `nodes[0]`），无 ibyteimg/本地路径/占位图；`time_text` 一律提交空串（依据见 §9.5-4）。
+- a01–a08 逐篇 md 头部均登记：三种标题口径（h1 / og_title / JSON-LD headline）差异、UTC→北京换算说明、结构取舍（video_slot、Instagram 嵌入、F1 Store 促销卡、Next Up 推荐区）、图注 alt 与 caption 不一致时的取值、车手号配对结论。
+
+### 9.4 结构统计与本地校验
+`verify_batch12.py` 对 8 组双文件执行 11 类检查，结果 **`BATCH FAILED: 0 / 8`**：
+
+| 篇 | layout/type | nodes | img | h2 | h3 | p | text parts | CJK | md↔json | 车手号配对 |
+|----|-------------|-------|-----|----|----|---|-----------|-----|---------|-----------|
+| a01 | FEATURE/PADDOCK | 59 | 7 | 0 | 7 | 45 | 52 | 1890 | 3177 字符一致 | 0 对 |
+| a02 | FEATURE/PADDOCK | 25 | 3 | 1 | 1 | 20 | 22 | 1127 | MATCH | 3（norris/1、piastri/81、hamilton/44） |
+| a03 | FEATURE/PADDOCK | 87 | 10 | 0 | 8 | 69 | 77 | 3772 | MATCH | 5（norris/1、piastri/81、verstappen/3、hamilton/44、antonelli/12） |
+| a04 | FEATURE/DRIVER | 32 | 2 | 1 | 0 | 29 | 30 | 1647 | MATCH | 7（norris/1、hamilton/44、alonso/14、bottas/77、verstappen/3、leclerc/16、perez/11） |
+| a05 | FEATURE/DRIVER | 38 | 1 | 0 | 5 | 32 | 37 | 1953 | 2931 字符一致 | 7（hamilton/44、verstappen/3、russell/63、albon/23、gasly/10、bottas/77、lawson/30） |
+| a06 | FEATURE/PADDOCK | 31 | 3 | 0 | 4 | 24 | 28 | 1719 | MATCH | 2（hamilton/44、sainz/55） |
+| a07 | FEATURE/PADDOCK | 23 | 2 | 0 | 1 | 20 | 21 | 1090 | MATCH | 0 对（正文与图注均无 F1 车手） |
+| a08 | FEATURE/PADDOCK | 86 | 10 | 5 | 0 | 71 | 76 | 3795 | 6536 字符一致 | 2（antonelli/12、hamilton/44） |
+
+检查项覆盖：顶层键集与键序（12 键，`url` 只在 `source` 内）、id 正则并与文件名 sha10 一致、`layout_code/type_code/format_code` 白名单、`tag_text` 单斜杠格式、`time_text==""` 且 published_at 与 id 日期同墙钟日并以 `+08:00` 收尾、`cover_url == nodes[0].attrs.src` 且域名合规、节点键形（img=`{name,attrs}`／文本=`{name,children}`）与 `children[*].type=="text"` 且非空、**md 滤 `![` 行后与 json `content.text` 逐字符相等**、**层级感知的节点回正文包含检查（`'#'*lvl + ' ' + s`，覆盖 h2）**、弯引号扫描（先剔除 `（原图注：…）`／`（原文此处嵌入…）` 括注）、车号配对与 tags 去重、`summary == 正文第 1 段`。
+
+- 前序两级校验（`check_ingest.py`、`verify_pair.py`）8/8 全绿：ASCII 引号成对、无三连以上英文词（白名单除外）、无 U+FFFD、无代理图源。
+- 全批 **弯引号命中数 0**；`audit_quotes12.py` 报出的大量段内 ASCII 双引号经逐条判读，均为 `"……,"他解释道。"……"` 这类段内闭合形态，属合法（见 §9.6-1）。
+
+### 9.5 入库与双通道复核
+1. **防重 POST**（`post_batch12.py`）：提交前二次防重——远端全量列表扫描 1049 id 收集完成（`collected=1049`），8 个 sha10 后缀均未命中；再逐条 `GET /api/v1/mp/news/{id}` 探测，8 个目标 id 全部 404 `news_not_found`；随后 POST `/api/v1/mp/news/ingest`（UA `mp-news-task/1.0`）：**8/8 HTTP 200 + `{"ok":true,"id":…}` 且响应 id 与请求一致，`posted: 8 | skipped: 0 | failed: 0`**，明细存 `%TEMP%\f1lifestyle\post12_results.json`。
+2. **通道一 · 详情接口**（`verify_remote12.py`，8/8 `DETAIL OK`，**`DETAIL VERIFY FAIL: 0`**）：`id/title/layout_code/type_code/tag_text/summary/cover_url` 严格相等；`published_at` 按响应 `tz=Asia/Shanghai` 换算瞬时并**截断微秒后**比对（服务端 DATETIME 落整秒）；`tags` 校验服务端已规范化（升序、全小写、无残留空格）且与本地 `sorted({strip().lower()})` 集合一致；`source.name/url`、`content.format_code=RICH_TEXT_NODES`、**逐节点 `json.dumps(sort_keys=True)` 全等**、`content.text` 全等。另记录远端 item 键集含本地未提交的 `pinned`、`weight` 两字段（服务端默认值，符合 ingest 接口契约）。
+3. **通道二 · 列表接口**（`poll_list12.py` 后台轮询，间隔 120s）：**第 1 轮即 `total=1057`、`hit=8/8`、`miss=[]`**，远端 total 1049→1057 与本批入库 8 篇完全吻合；命中页为 page 2（a01–a05）、page 5（a06、a07）、page 6（a08），快照缓存时滞本次未构成阻塞（历史最长约 9 分钟，见 §6.3/§7.5-1/§8.3-4）。结果存 `%TEMP%\f1lifestyle\poll_list12.json`。
+4. **本批复测确立的服务端字段口径**（写入本报告供后续批次直接沿用）：
+   - `time_text` **由服务端计算并回显**：近期文章输出相对时间（a01 → `4 天前`），较早文章输出 `YYYY.MM.DD`（a02–a08 → `2026.12.12`…`2026.11.16`）。`mp_news_ingest_api.md` 第 48 行明示该字段「入库时不会使用」，故**本地恒传 `""` 为正确口径**，复核时不得据此判差异。
+   - `tags` **服务端 trim + 转小写 + 去重 + 排序后入库**（api 文档第 39 行），本地大小写混合数组与远端顺序必然不同，只能按规范化集合比对。
+   - `published_at` 远端回显带 `+08:00` 且**截断到整秒**（如 a01 本地 `.914` → 远端 `2026-12-16T23:18:29+08:00`），复核须按「瞬时 + 秒级」对齐。
+
+### 9.6 引号与文本口径（本批定标 + 2 处存量修正）
+1. **定标**：中文正文**零弯引号**；整段直接对白用 ASCII 双引号 `"…"`；段内叙述穿插的引语、口号、话题标签、形容性引用用 ASCII 单引号 `'…'`（如 `'时间与距离就是一切'`、`'#WindbagsUnited'`、`'我是谁'`、`'我'`、`'bunfight'`）；`"……,"他解释道。"……"` 属合法的段内闭合，**不计为偏差**；原站编辑插注保留 ASCII 方括号（`[Formula 1]`、`[clothing]`），含弯撇号的插注（a08 `[Mercedes’ Content Director]`）在译文方括号内改用中文职衔，避免弯引号入库。
+2. **存量修正（重跑生成脚本后复校归零）**：a01 `build_a01.py` 第 50、54 行 `‘我是谁’`、`‘我’` → ASCII 单引号；a05 `build_a05.py` 第 149 行 `"#WindbagsUnited"` → `'#WindbagsUnited'`。两篇 md/json 已按新口径重新生成（`md==json` 长度 3177 / 2931）。
+3. **跨段引语保真**：a07、a08 原站存在多组跨段引语（首段不闭合、次段重开引号、末段闭合；a08 第 [8] 段段首原站即无开引号），译文按原样复现标点结构，未擅自补齐或闭合。
+
+### 9.7 偏差与备注（如实记录）
+1. **封面/头图两类形态（本批 a07、a08 为 hero≠og_image 两例）**：详情页头部 hero 图与 og_image **不同源**（a07 `hero image Terry Crews.webp` vs `GettyImages-2274334188.webp`；a08 `HERO Sutton.webp` vs `DISPLAY Sutton.webp`），两图均不在正文流内且 hero 的 alt 为空，均经 GET（Range）校验为 206/image/webp 真实素材后**仍不采用为封面**，`cover_url` 取正文首图并提升 `nodes[0]`，取舍在 md 头部注明（延续 §7.5-3、§8.4-1 口径）。
+2. **标题层级（a08 唯一 h2 篇）**：a08 原站 5 个小节标题均为 **h2**（a01–a07 均为 h3），按现行规范保留原层级不降级；**`check_ingest.py` 只统计 p/h3，对 h2 存在盲区**，故本批复校脚本增加层级感知的包含检查，并对 h2 节点同样执行键集/children 检查（库内已有 6 篇含 h2 先例）。
+3. **Getty 版权行与摄影署名口径（本批新增）**：原站 caption 中的版权行 `(Photo by Mark Sutton - Formula 1/Formula 1 via Getty Images)`、署名 `(Mark Sutton)` 属图注组成部分，**只照原样并入「原图注」括注，中文图注不译该行**（a03、a08 一致）；收尾标点、版权行前的双空格、句与版权行间缺失的句点一律原样保留不修正。
+4. **a01 无 CJK 节点 9 处的定性**：`peek_a01.py` 逐节点核实为原站 F1 Store 商品清单条目（`• Formula 1 x Disney Fuel Racing Jacket`、`• McLaren T7 Pants` 等），属有意原样保留的商品名，非翻译缺失、非缺陷。
+5. **网络异常与幂等处置**：`post_batch12.py` 首跑在 a01 详情探测阶段抛 `ssl.SSLEOFError [SSL: UNEXPECTED_EOF_WHILE_READING]` 中断——**当时尚未发出任何 POST，库未被污染**；为此新增 `retry()`（4 次退避，2s+2n·s）并套用于列表扫描、详情探测与 POST（ingest 为 Upsert，重试幂等），重跑后 8/8 成功。
+6. **接口响应结构（供后续批次勿再误判）**：详情接口返回**包裹结构** `{ok, generated_at_utc, tz, base_url, item:{…}}`，判重与比对须取 `item`；不存在的 id 返回 HTTP 404 `{"ok":false,"error":"news_not_found"}`，可直接用作防重探测。
+7. **非正文内容处理**：各篇 video_slot（CSR 视频槽，服务端未下发可读标题/链接）、文末 F1 Store 促销卡、Next Up/相关阅读推荐区按规范剔除并在头部备注；Instagram reel 嵌入（a04/a05/a07 等）仅下发链接，以 p 节点括注原样保留位置与完整 URL，不虚构内容。
+8. **工作区遗留临时件（非本批产生）**：根目录存在 `_art_01..36.html`、`_art_*.html.parsed.json`、`_tr_01..36.json`、`_*.ps1`、`_list2.html` 等散件（时间戳 2026-12-17 ~ 12-21 11:53，均早于本批流水线首个动作 14:06），另有 `.idea/`、`f1_v8_research_20261120/` 未跟踪目录。本批全部中间件位于 `%TEMP%\f1lifestyle\`，未向工作区新增临时文件；上述遗留件是否清理待用户决定（若 commit，须显式按文件名添加本批 16 个双文件 + 状态快照 + 本报告，避免误提交散件）。
+
+### 9.8 累计与 Git
+- 本批新增 8 组双文件（§9.3 a01–a08），工作区 `*_f1_*` 双文件累计 **48 组**（首批 9 + 往前 30 + 增量 1 + 本批 8）；远端 `n_f1_` 记录 41 → **49**，栏目累计已处理 49 篇（含 2 篇复用既有远端记录）。
+- **Git：本批 8 组双文件、刷新的状态快照与本报告 §9 均未 commit / 未 push（待用户授权）。**
