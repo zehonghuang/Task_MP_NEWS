@@ -1,0 +1,142 @@
+{
+  "id": "n_autosport_20261221_6738ba6c01",
+  "layout_code": "STANDARD",
+  "type_code": "TECH",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "迈凯伦 / 不能只怪引擎",
+  "tags": ["mclaren", "collins", "mercedes", "norris", "1", "piastri", "81", "power-unit", "chassis", "skysports"],
+  "title": "柯林斯：迈凯伦不能把所有问题都归咎于引擎",
+  "summary": "前阿斯顿·马丁策略师、Sky Sports 分析师柯林斯在 The F1 Show 年度盘点中说，迈凯伦是今年开局几大领先车队里最让人失望的一支，因为它用的是和冠军梅赛德斯完全相同的动力单元。她指出换新引擎会带来动力输出曲线不明、速比设定和能量释放无从把握等一系列适配难题，但迈凯伦自己也带来了不奏效的升级，底盘同样存在理解偏差。连续两届车队冠军最终只列年度第四，仅落后红牛 1 分。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s1200/lando-norris-mclaren-oscar-pia-a10884291-b706-2.webp",
+  "published_at": "2026-12-21T19:00:04+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "前阿斯顿·马丁策略师、Sky Sports 一级方程式分析师伯尼·柯林斯认为，迈凯伦不能把艰难的 2026 赛季全部归咎于梅赛德斯引擎。\n\n这支沃金车队在 2024 和 2025 年连续夺冠之后，2026 赛季最终只排名年度第四。\n\n在做客 The F1 Show 的年度盘点节目时，柯林斯表示，迈凯伦是赛季初几支领先车队中最令人失望的一支，毕竟它用的是与冠军梅赛德斯完全相同的动力单元。\n\n「我想我们经常讨论一个问题：靠买来的引擎能不能拿车队总冠军？今年开局就把这种做法的巨大劣势摆了出来。」柯林斯说。\n\n「你拿到一台新引擎，因为不清楚正确的动力输出曲线，你连挡位速比该怎么设都不知道。你也没有完全弄明白自己是怎么使用这台引擎的，能量释放会怎么配合，以及其中所有细微的环节。」\n\n兰多·诺里斯，迈凯伦；奥斯卡·皮亚斯特里，迈凯伦\n\n图片来源：Simon Galloway / LAT Images via Getty Images\n\n不过她也补充说，迈凯伦自身的研发同样出了岔子。\n\n「就像卡伦说的那样，迈凯伦近年很少出现升级部件不奏效的情况。」柯林斯说，「所以他们不能把所有抱怨都推到引擎这套动力单元上，因为底盘方面也有理解不到位的地方。因此从整体看，他们会把今年当作令人失望的一年。」\n\n在兰多·诺里斯阿布扎比大奖赛罚时的申诉被驳回之后，迈凯伦最终以年度第四收官，只落后第三名红牛 1 分，距离第二的法拉利 61 分，距离夺冠的梅赛德斯车队 252 分。\n\n诺里斯包办了迈凯伦 2026 赛季全部三场大奖赛胜利，以 284 分排名车手榜第四；他的队友奥斯卡·皮亚斯特里以 200 分位列第七。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s1200/lando-norris-mclaren-oscar-pia-a10884291-b706-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "前阿斯顿·马丁策略师、Sky Sports 一级方程式分析师伯尼·柯林斯认为，迈凯伦不能把艰难的 2026 赛季全部归咎于梅赛德斯引擎。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这支沃金车队在 2024 和 2025 年连续夺冠之后，2026 赛季最终只排名年度第四。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在做客 The F1 Show 的年度盘点节目时，柯林斯表示，迈凯伦是赛季初几支领先车队中最令人失望的一支，毕竟它用的是与冠军梅赛德斯完全相同的动力单元。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「我想我们经常讨论一个问题：靠买来的引擎能不能拿车队总冠军？今年开局就把这种做法的巨大劣势摆了出来。」柯林斯说。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「你拿到一台新引擎，因为不清楚正确的动力输出曲线，你连挡位速比该怎么设都不知道。你也没有完全弄明白自己是怎么使用这台引擎的，能量释放会怎么配合，以及其中所有细微的环节。」"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/0rVPvry0/s1200/lando-norris-mclaren-oscar-pia.webp",
+        "alt": "兰多·诺里斯，迈凯伦；奥斯卡·皮亚斯特里，迈凯伦",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "兰多·诺里斯，迈凯伦；奥斯卡·皮亚斯特里，迈凯伦"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Simon Galloway / LAT Images via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "不过她也补充说，迈凯伦自身的研发同样出了岔子。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「就像卡伦说的那样，迈凯伦近年很少出现升级部件不奏效的情况。」柯林斯说，「所以他们不能把所有抱怨都推到引擎这套动力单元上，因为底盘方面也有理解不到位的地方。因此从整体看，他们会把今年当作令人失望的一年。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在兰多·诺里斯阿布扎比大奖赛罚时的申诉被驳回之后，迈凯伦最终以年度第四收官，只落后第三名红牛 1 分，距离第二的法拉利 61 分，距离夺冠的梅赛德斯车队 252 分。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "诺里斯包办了迈凯伦 2026 赛季全部三场大奖赛胜利，以 284 分排名车手榜第四；他的队友奥斯卡·皮亚斯特里以 200 分位列第七。"
+        }
+      ]
+    }
+  ]
+  }
+}

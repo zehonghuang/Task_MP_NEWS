@@ -1,0 +1,160 @@
+{
+  "id": "n_autosport_20261221_dfd7493016",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "法拉利 / 复兴关键人",
+  "tags": ["ferrari", "lazenby", "horner", "croft", "chandhok", "collins", "vasseur", "red-bull", "skysports", "todt"],
+  "title": "F1主持人点出能让法拉利重现胜利的「一个人」",
+  "summary": "Sky Sports F1 主持人拉森比在 The F1 Show 年度盘点中直言，前红牛首席执行官兼领队霍纳就是能把法拉利重新变成赢家的那个人——霍纳自 2025 年 7 月被解雇后一直远离围场。昌德霍克则回望舒马赫时代，认为蒙特泽莫罗替车队挡住菲亚特集团压力、托德再保护竞赛团队的层层架构才是成功根基，而法拉利现在已不具备。克罗夫特认可霍纳是首选，但怀疑法拉利高层是否愿意给他按自己方式执掌车队的自由。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s1200/charles-leclerc-ferrari-lewis-a10884284-b704-2.webp",
+  "published_at": "2026-12-21T18:00:03+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "Sky Sports F1 主持人西蒙·拉森比认为，前红牛车队首席执行官兼领队克里斯蒂安·霍纳就是能把法拉利重新变成一支常胜车队的那个人。\n\n这期 The F1 Show 年度盘点是在弗雷德·瓦瑟尔宣布卸任法拉利领队之前录制的，拉森比、首席评论员大卫·克罗夫特、前一级方程式车手卡伦·昌德霍克以及嘉宾伯尼·柯林斯一起讨论了法拉利这个赛季。\n\n克罗夫特抛出问题：外面有没有「能改变法拉利文化」的人，以及领队之上的那些老板会不会给这个人足够的自由度去动手改造。\n\n昌德霍克提起法拉利统治级的舒马赫时代。他说，那时候卢卡·迪·蒙特泽莫罗替车队挡住了更大的菲亚特集团，让·托德则在下面保护着竞赛团队。\n\n「他们打造出那种令人难以置信的胜利文化，也立下了我认为如今所有一级方程式车队都在沿用的模板。」昌德霍克说，并补充道他并不认为法拉利现在还有那样的架构。\n\n刘易斯·汉密尔顿，法拉利\n\n图片来源：Alex Pantling / LAT Images via Getty Images\n\n随后拉森比陈述了他看好这位前红牛掌门人的理由——霍纳自 2025 年 7 月被解雇后就一直远离 F1 围场。\n\n「我认为确实有一个人选。」拉森比说完便点出了霍纳的名字。\n\n「我只是在想，如果明年还是这个样子，他们会不会干脆说，那就全力以赴赌这一把，因为他过去取得过成功，而且他人就在外面。」\n\n克罗夫特认同霍纳符合条件，但质疑法拉利的层级体系是否会允许他按自己的方式运营车队。\n\n「你看，他确实是首选人选，但他们会不会允许他成为那个首选人选？」克罗夫特说。\n\n法拉利以 545 分获得 2026 赛季车队年度亚军，落后冠军梅赛德斯 191 分。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s1200/charles-leclerc-ferrari-lewis-a10884284-b704-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "Sky Sports F1 主持人西蒙·拉森比认为，前红牛车队首席执行官兼领队克里斯蒂安·霍纳就是能把法拉利重新变成一支常胜车队的那个人。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这期 The F1 Show 年度盘点是在弗雷德·瓦瑟尔宣布卸任法拉利领队之前录制的，拉森比、首席评论员大卫·克罗夫特、前一级方程式车手卡伦·昌德霍克以及嘉宾伯尼·柯林斯一起讨论了法拉利这个赛季。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "克罗夫特抛出问题：外面有没有「能改变法拉利文化」的人，以及领队之上的那些老板会不会给这个人足够的自由度去动手改造。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "昌德霍克提起法拉利统治级的舒马赫时代。他说，那时候卢卡·迪·蒙特泽莫罗替车队挡住了更大的菲亚特集团，让·托德则在下面保护着竞赛团队。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「他们打造出那种令人难以置信的胜利文化，也立下了我认为如今所有一级方程式车队都在沿用的模板。」昌德霍克说，并补充道他并不认为法拉利现在还有那样的架构。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/0R7BJWo2/s1200/lewis-hamilton-ferrari.webp",
+        "alt": "刘易斯·汉密尔顿，法拉利",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "刘易斯·汉密尔顿，法拉利"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Alex Pantling / LAT Images via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "随后拉森比陈述了他看好这位前红牛掌门人的理由——霍纳自 2025 年 7 月被解雇后就一直远离 F1 围场。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「我认为确实有一个人选。」拉森比说完便点出了霍纳的名字。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「我只是在想，如果明年还是这个样子，他们会不会干脆说，那就全力以赴赌这一把，因为他过去取得过成功，而且他人就在外面。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "克罗夫特认同霍纳符合条件，但质疑法拉利的层级体系是否会允许他按自己的方式运营车队。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「你看，他确实是首选人选，但他们会不会允许他成为那个首选人选？」克罗夫特说。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "法拉利以 545 分获得 2026 赛季车队年度亚军，落后冠军梅赛德斯 191 分。"
+        }
+      ]
+    }
+  ]
+  }
+}

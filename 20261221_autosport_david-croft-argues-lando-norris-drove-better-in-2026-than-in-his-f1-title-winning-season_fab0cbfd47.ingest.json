@@ -1,0 +1,160 @@
+{
+  "id": "n_autosport_20261221_fab0cbfd47",
+  "layout_code": "STANDARD",
+  "type_code": "DRIVER",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "诺里斯 / 最佳表现年",
+  "tags": ["norris", "1", "mclaren", "croft", "chandhok", "piastri", "81", "red-bull", "abu-dhabi", "skysports"],
+  "title": "克罗夫特：诺里斯2026年开得比夺冠那个赛季更好",
+  "summary": "Sky Sports 首席评论员克罗夫特在 The F1 Show 年度盘点中表示，他认同诺里斯本人「这大概是我在 F1 最好的一年」的说法：虽然迈凯伦难以重现前两季的强势，但他认为诺里斯展现出更成熟的一面，也许比 2025 年夺冠赛季开得还好。克罗夫特指出他本该赢下马德里，是虚拟安全车毁掉了机会；昌德霍克同样盛赞他赛季精彩，巴西一战在困难条件下堪称震撼。诺里斯全年 284 分排名第四，包办迈凯伦三场胜利。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s1200/lando-norris-mclaren-a10884191-b706-2.webp",
+  "published_at": "2026-12-21T12:28:08+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "Sky Sports 一级方程式首席评论员大卫·克罗夫特认为，迈凯伦的兰多·诺里斯在 2026 年的发挥比 2025 年那个夺冠赛季还要好。\n\n诺里斯以 284 分在 2026 年排名年度第四，在匈牙利、荷兰和巴西拿下三场胜利，而迈凯伦始终难以匹配前两个赛季的状态。\n\n收官战之前，诺里斯对路透社表示，就个人层面而言 2026 年「大概是我在 F1 最好的一年」，尽管赛车远未达到迈凯伦需要的水平。\n\n在 The F1 Show 年度盘点中讨论这一说法时，克罗夫特表示认同。\n\n「他本该赢下马德里，是虚拟安全车把这一切毁了。」克罗夫特说，「如果他赢了马德里，我们就会更大声地喊他是冠军的有力争夺者。然后迈凯伦迷失了方向。\n\n兰多·诺里斯，迈凯伦\n\n图片来源：Artur Widak / NurPhoto via Getty Images\n\n「今年他在一定程度上被赛车辜负了，因为我真的觉得兰多表现出更成熟的一面，开得也许比他夺冠那个赛季还要好。」\n\n同为嘉宾的前 F1 车手卡伦·昌德霍克也表示认同，并特别提到这位英国车手错失的那些比赛，而不只是他赢下的那些。\n\n「我觉得他度过了一个精彩的赛季。」昌德霍克说，「显然他赢了三场比赛。本该赢马德里。也有可能赢迈阿密。\n\n「巴西那场简直不可思议，那么难的条件下却是一场震撼人心的比赛。」\n\n诺里斯的队友奥斯卡·皮亚斯特里以 200 分排名年度第七，迈凯伦全季三场胜利全部由诺里斯拿下。\n\n在车队就诺里斯阿布扎比大奖赛 5 秒罚时提出的复查请求被驳回之后，这支沃金车队以车队榜第四收官，仅比红牛少 1 分。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s1200/lando-norris-mclaren-a10884191-b706-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "Sky Sports 一级方程式首席评论员大卫·克罗夫特认为，迈凯伦的兰多·诺里斯在 2026 年的发挥比 2025 年那个夺冠赛季还要好。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "诺里斯以 284 分在 2026 年排名年度第四，在匈牙利、荷兰和巴西拿下三场胜利，而迈凯伦始终难以匹配前两个赛季的状态。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "收官战之前，诺里斯对路透社表示，就个人层面而言 2026 年「大概是我在 F1 最好的一年」，尽管赛车远未达到迈凯伦需要的水平。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在 The F1 Show 年度盘点中讨论这一说法时，克罗夫特表示认同。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「他本该赢下马德里，是虚拟安全车把这一切毁了。」克罗夫特说，「如果他赢了马德里，我们就会更大声地喊他是冠军的有力争夺者。然后迈凯伦迷失了方向。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/YE9ErvKY/s1200/lando-norris-mclaren.webp",
+        "alt": "兰多·诺里斯，迈凯伦",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "兰多·诺里斯，迈凯伦"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Artur Widak / NurPhoto via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「今年他在一定程度上被赛车辜负了，因为我真的觉得兰多表现出更成熟的一面，开得也许比他夺冠那个赛季还要好。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "同为嘉宾的前 F1 车手卡伦·昌德霍克也表示认同，并特别提到这位英国车手错失的那些比赛，而不只是他赢下的那些。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「我觉得他度过了一个精彩的赛季。」昌德霍克说，「显然他赢了三场比赛。本该赢马德里。也有可能赢迈阿密。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「巴西那场简直不可思议，那么难的条件下却是一场震撼人心的比赛。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "诺里斯的队友奥斯卡·皮亚斯特里以 200 分排名年度第七，迈凯伦全季三场胜利全部由诺里斯拿下。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在车队就诺里斯阿布扎比大奖赛 5 秒罚时提出的复查请求被驳回之后，这支沃金车队以车队榜第四收官，仅比红牛少 1 分。"
+        }
+      ]
+    }
+  ]
+  }
+}
