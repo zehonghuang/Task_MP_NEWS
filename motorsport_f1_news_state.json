@@ -1,31 +1,63 @@
 {
     "source":  "https://www.motorsport.com/f1/news/",
-    "fetched_at":  "2026-12-23T12:01:22+08:00",
-    "count":  6,
+    "fetched_at":  "2026-12-24T10:55:33+08:00",
+    "count":  14,
     "urls":  [
                  {
-                     "url":  "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/",
-                     "text":  "Guenther Steiner warns Christian Horner and Ferrari could clash Formula 1 F1 Formula 1 7 h Guenther Steiner warns Christian Horner and Ferrari could clash"
+                     "url":  "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/",
+                     "text":  "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa Formula 1 F1 Formula 1 3 h Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/",
-                     "text":  "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola Formula 1 F1 Formula 1 8 h Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola"
+                     "url":  "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/",
+                     "text":  "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal Formula 1 F1 Formula 1 5 h Lando Norris shocked at Oscar Piastri’s seafood Christmas meal"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/",
-                     "text":  "The structural disconnect that Marcin Budkowski is addressing at Cadillac Formula 1 F1 Formula 1 10 h The structural disconnect that Marcin Budkowski is addressing at Cadillac"
+                     "url":  "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/",
+                     "text":  "Eddie Irvine reveals how Michael Schumacher defied Ferrari\u0027s \"shocker of a car\" in 1996 Formula 1 F1 Formula 1 6 h Eddie Irvine reveals how Michael Schumacher defied Ferrari\u0027s \"shocker of a car\" in 1996"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/",
-                     "text":  "Alpine sets date to reveal new 2027 Gucci livery Formula 1 F1 Formula 1 12 h Alpine sets date to reveal new 2027 Gucci livery"
+                     "url":  "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/",
+                     "text":  "Arvid Lindblad and family volunteer at London homelessness charity Formula 1 F1 Formula 1 7 h Arvid Lindblad and family volunteer at London homelessness charity"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/",
-                     "text":  "Why Christian Horner should be Ferrari\u0027s first choice to replace Frederic Vasseur Formula 1 F1 Formula 1 16 h Why Christian Horner should be Ferrari\u0027s first choice to replace Frederic Vasseur"
+                     "url":  "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/",
+                     "text":  "F1 power units 2027: All engine suppliers and contract durations Formula 1 F1 Formula 1 9 h F1 power units 2027: All engine suppliers and contract durations"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/",
-                     "text":  "Why Miami was the first sign Piastri needed driving style change Formula 1 F1 Formula 1 18 h Why Miami was the first sign Piastri needed driving style change"
+                     "url":  "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/",
+                     "text":  "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break Formula 1 F1 Formula 1 9 h Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/",
+                     "text":  "Max Verstappen\u0027s sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase Formula 1 F1 Formula 1 10 h Max Verstappen\u0027s sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/",
+                     "text":  "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner Formula 1 F1 Formula 1 11 h Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/",
+                     "text":  "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion Formula 1 F1 Formula 1 13 h George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/",
+                     "text":  "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner Formula 1 F1 Formula 1 14 h Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/",
+                     "text":  "Official 2027 F1 entry list: What\u0027s new? Formula 1 F1 Formula 1 15 h Official 2027 F1 entry list: What\u0027s new? Trending 1 . \u003cdiv class=\"flex-1 border-b border-item-card-default-border"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/",
+                     "text":  "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title Formula 1 F1 Formula 1 15 h Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/",
+                     "text":  "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes Formula 1 F1 Formula 1 16 h Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/",
+                     "text":  "Why Laurent Mekies will never regret Red Bull\u0027s 2025 push that led to 2026 compromise Formula 1 F1 Formula 1 17 h Why Laurent Mekies will never regret Red Bull\u0027s 2025 push that led to 2026 compromise"
                  }
              ]
 }
