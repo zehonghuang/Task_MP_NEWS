@@ -1,0 +1,133 @@
+{
+  "id": "n_autosport_20261224_1c4bb736ab",
+  "layout_code": "STANDARD",
+  "type_code": "DRIVER",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "哈贾尔 / 排位强正赛弱",
+  "tags": ["karun-chandhok", "hadjar", "6", "verstappen", "3", "red-bull", "racing-bulls", "abu-dhabi", "russell", "63", "piastri", "81", "bernie-collins", "sky-sports"],
+  "title": "查铎盛赞哈贾尔的排位赛速度，却质疑他的周日正赛表现",
+  "summary": "据前车手、Sky Sports F1评论员卡伦·查铎评价，伊萨克·哈贾尔在2026年与四届F1世界冠军马克斯·维斯塔潘并肩时，排位赛表现「出色」。这位法国人在姊妹车队Racing Bulls度过一个亮眼的处子赛季后，2026年升入米尔顿凯恩斯的车队，最终以130分排名车手榜第八，而获得亚军的维斯塔潘积341分。哈贾尔在阿布扎比收官战击败队友夺得杆位——那场比赛维斯塔潘从第四发车并最终夺冠——他还在摩纳哥、阿塞拜疆和巴西三度登上领奖台。查铎指出积分差距说明了哈贾尔的短板所在：「积分是在正赛里发放的」，并称拉塞尔和皮亚斯特里同理，因此哈贾尔跌出了他的前十。天空体育策略专家伯尼·柯林斯则对哈贾尔年末的状态更为乐观。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s1200/isack-hadjar-red-bull-racing-a10884764-b707-2.webp",
+  "published_at": "2026-12-24T13:30:02+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "据前车手、Sky Sports F1评论员卡伦·查铎说法，伊萨克·哈贾尔在2026年与四届一级方程式世界冠军马克斯·维斯塔潘同队时，排位赛环节的表现「非常出色」。\n\n这位法国人在姊妹车队Racing Bulls度过了一个亮眼的新秀赛季，2026年因此升入这支米尔顿凯恩斯阵营的车队。他以130分结束2026赛季、位列车手榜第八，而获得年度第二的维斯塔潘积341分。\n\n哈贾尔在阿布扎比收官战上击败队友夺得杆位——那场比赛维斯塔潘从第四位发车并一路赢下胜利——此外他还在摩纳哥、阿塞拜疆和巴西三度登上领奖台。\n\n在《The F1 Show》的年度盘点节目中讨论红牛赛季时，主持人西蒙·拉赞比表示哈贾尔在周六令人印象深刻，因为在排位赛中他把维斯塔潘逼得比对方此前大多数队友都更近；但他也提出疑问：哈贾尔周日正赛的状态是否需要提高。\n\n伊萨克·哈贾尔（红牛车队）\n\n图片来源：Paul Foster\n\n查铎表示，两人之间的积分差距正说明哈贾尔在哪里掉了链子。「说到底，积分是在正赛里发放的，」这位前车手说，并补充道乔治·拉塞尔和奥斯卡·皮亚斯特里也是一样。\n\n「排位赛非常出色，但积分是在正赛里拿的；而在一圈接一圈不间断的节奏上，维斯塔潘简直不可思议。所以对我来说，哈贾尔算是从我的前十里掉出去了。我不认为他在周日能稳定地做到应有那么好。」\n\n天空体育的策略专家伯尼·柯林斯对哈贾尔收官阶段的方式更为乐观。\n\n「红牛这一年比年初大家预期的要好，」她说。「但当你看到赛季末能够拿出那样的性能，尤其是哈贾尔在末段能有何等表现，整个赛季本可以更好。」",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s1200/isack-hadjar-red-bull-racing-a10884764-b707-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "据前车手、Sky Sports F1评论员卡伦·查铎说法，伊萨克·哈贾尔在2026年与四届一级方程式世界冠军马克斯·维斯塔潘同队时，排位赛环节的表现「非常出色」。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这位法国人在姊妹车队Racing Bulls度过了一个亮眼的新秀赛季，2026年因此升入这支米尔顿凯恩斯阵营的车队。他以130分结束2026赛季、位列车手榜第八，而获得年度第二的维斯塔潘积341分。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "哈贾尔在阿布扎比收官战上击败队友夺得杆位——那场比赛维斯塔潘从第四位发车并一路赢下胜利——此外他还在摩纳哥、阿塞拜疆和巴西三度登上领奖台。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在《The F1 Show》的年度盘点节目中讨论红牛赛季时，主持人西蒙·拉赞比表示哈贾尔在周六令人印象深刻，因为在排位赛中他把维斯塔潘逼得比对方此前大多数队友都更近；但他也提出疑问：哈贾尔周日正赛的状态是否需要提高。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/YvKQyvE6/s1200/isack-hadjar-red-bull-racing.webp",
+        "alt": "伊萨克·哈贾尔（红牛车队）",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "伊萨克·哈贾尔（红牛车队）"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Paul Foster"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "查铎表示，两人之间的积分差距正说明哈贾尔在哪里掉了链子。「说到底，积分是在正赛里发放的，」这位前车手说，并补充道乔治·拉塞尔和奥斯卡·皮亚斯特里也是一样。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「排位赛非常出色，但积分是在正赛里拿的；而在一圈接一圈不间断的节奏上，维斯塔潘简直不可思议。所以对我来说，哈贾尔算是从我的前十里掉出去了。我不认为他在周日能稳定地做到应有那么好。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "天空体育的策略专家伯尼·柯林斯对哈贾尔收官阶段的方式更为乐观。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「红牛这一年比年初大家预期的要好，」她说。「但当你看到赛季末能够拿出那样的性能，尤其是哈贾尔在末段能有何等表现，整个赛季本可以更好。」"
+        }
+      ]
+    }
+  ]
+  }
+}

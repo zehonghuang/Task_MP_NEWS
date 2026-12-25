@@ -1,0 +1,142 @@
+{
+  "id": "n_autosport_20261224_ba664d24ac",
+  "layout_code": "STANDARD",
+  "type_code": "TECH",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "红牛 / 引擎升级政治博弈",
+  "tags": ["bernie-collins", "red-bull", "ford", "aduo", "mercedes", "ferrari", "audi", "honda", "verstappen", "3", "hadjar", "6", "racing-bulls", "sky-sports"],
+  "title": "柯林斯：红牛的对手「在政治上做得漂亮」才拿到额外引擎升级",
+  "summary": "Sky Sports分析师、前阿斯顿马丁F1策略师伯尼·柯林斯表示，红牛的一些对手「在政治上做得漂亮」，才在2026年争取到额外的引擎升级名额。红牛动力总成与福特合作造引擎、2026年才首次参赛，却在国际汽联新设的ADUO额外开发升级机制下成了标杆——该机制只衡量内燃引擎而非含电池套件的完整动力单元，而2026年规则的内燃与电力输出比接近50:50。经国际汽联评审，梅赛德斯拿到2026年一次、2027年一次额外升级，法拉利、奥迪和本田则各获本赛季两次、下赛季两次，红牛一次未得。柯林斯暗示有人在政治博弈上占了便宜，尽管整体套件未必更强。红牛以485分位列制造商第三，同样搭载红牛动力总成的Racing Bulls以116分排名第五。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s1200/max-verstappen-red-bull-racing-a10884769-b707-2.webp",
+  "published_at": "2026-12-24T17:30:03+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "据Sky Sports分析师、前阿斯顿马丁F1策略师伯尼·柯林斯透露，红牛的一些对手「在政治上做得漂亮」，才在2026年拿到了额外的引擎升级名额。\n\n红牛动力总成与福特合作打造引擎，2026年才首次进入围场，却在国际汽联新设的「额外开发与升级机会」（ADUO）制度下成了标杆——该制度为内燃引擎落后的制造商提供额外升级名额。\n\nADUO制度只衡量内燃引擎，而非包含电池组在内的完整动力单元。而2026年规则引入的内燃与电力输出分配比例接近50:50。\n\n国际汽联的评审结果是：梅赛德斯获得2026年一次额外升级、2027年再一次；法拉利、奥迪和本田则各自拿到本赛季两次以及下赛季两次。红牛一次都没有。\n\n马克斯·维斯塔潘（红牛车队）、伊萨克·哈贾尔（红牛车队）\n\n图片来源：Alex Pantling / LAT Images via Getty Images\n\n柯林斯在Sky Sports《The F1 Show》年度盘点特辑上表示，红牛唯一的失手之处正是在这场政治博弈里。\n\n「唯一一次稍微接不住球的地方，是显然有些人虽然在政治运作上做得不错、内燃引擎并不是最强的，却换到了升级名额，尽管整个动力单元 package 总体来看可能更强，」她说。「有人在政治层面干得漂亮，对吧？」\n\n红牛以485分获得制造商锦标赛第三名，同样由红牛动力总成提供引擎的Racing Bulls以116分排名第五。\n\n「这太了不起了，」柯林斯这样评价红牛动力总成项目。「之前所有的声音都在说这件事有多庞大，说他们根本不可能做成。」\n\n她还补充说，作为一个整体动力单元，它在整个赛季的表现「几乎无可挑剔」。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s1200/max-verstappen-red-bull-racing-a10884769-b707-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "据Sky Sports分析师、前阿斯顿马丁F1策略师伯尼·柯林斯透露，红牛的一些对手「在政治上做得漂亮」，才在2026年拿到了额外的引擎升级名额。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "红牛动力总成与福特合作打造引擎，2026年才首次进入围场，却在国际汽联新设的「额外开发与升级机会」（ADUO）制度下成了标杆——该制度为内燃引擎落后的制造商提供额外升级名额。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "ADUO制度只衡量内燃引擎，而非包含电池组在内的完整动力单元。而2026年规则引入的内燃与电力输出分配比例接近50:50。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "国际汽联的评审结果是：梅赛德斯获得2026年一次额外升级、2027年再一次；法拉利、奥迪和本田则各自拿到本赛季两次以及下赛季两次。红牛一次都没有。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/0JXRm7yY/s1200/max-verstappen-red-bull-racing.webp",
+        "alt": "马克斯·维斯塔潘（红牛车队）、伊萨克·哈贾尔（红牛车队）",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "马克斯·维斯塔潘（红牛车队）、伊萨克·哈贾尔（红牛车队）"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Alex Pantling / LAT Images via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "柯林斯在Sky Sports《The F1 Show》年度盘点特辑上表示，红牛唯一的失手之处正是在这场政治博弈里。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「唯一一次稍微接不住球的地方，是显然有些人虽然在政治运作上做得不错、内燃引擎并不是最强的，却换到了升级名额，尽管整个动力单元 package 总体来看可能更强，」她说。「有人在政治层面干得漂亮，对吧？」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "红牛以485分获得制造商锦标赛第三名，同样由红牛动力总成提供引擎的Racing Bulls以116分排名第五。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「这太了不起了，」柯林斯这样评价红牛动力总成项目。「之前所有的声音都在说这件事有多庞大，说他们根本不可能做成。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "她还补充说，作为一个整体动力单元，它在整个赛季的表现「几乎无可挑剔」。"
+        }
+      ]
+    }
+  ]
+  }
+}

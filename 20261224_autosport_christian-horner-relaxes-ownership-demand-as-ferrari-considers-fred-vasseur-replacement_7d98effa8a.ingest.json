@@ -1,0 +1,142 @@
+{
+  "id": "n_autosport_20261224_7d98effa8a",
+  "layout_code": "BREAKING",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "法拉利 / 领队继任人选",
+  "tags": ["ferrari", "horner", "vasseur", "vigna", "elkann", "red-bull", "leclerc", "16", "hamilton", "44", "the-times", "sky-sports"],
+  "title": "霍纳放宽持股要求，正值法拉利物色瓦塞尔的继任者",
+  "summary": "前红牛赛车CEO兼领队克里斯蒂安·霍纳近日表示，若要出任法拉利新车队领队，他愿意放弃自己此前坚持的持股要求。法拉利正在寻找弗雷德·瓦塞尔的替代者——后者于12月14日辞职，目前由CEO贝内代托·维尼亚临时接管车队。霍纳自2025年7月被红牛解职后一直远离F1围场，而在他执掌车队的20年里，红牛拿下8个车手总冠军和6个制造商总冠军。意大利媒体报道称，霍纳「即使没有股份作为回报也愿意接受跃马的挑战」，法拉利执行董事长约翰·埃尔坎正试图把这位53岁的人选带到马拉内罗。代价不会便宜：霍纳要求掌握完整权力，且来意大利任职的薪酬诉求相当高。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s1200/christian-horner-a10884737-b704-2.webp",
+  "published_at": "2026-12-24T14:00:02+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "前红牛赛车CEO兼车队领队克里斯蒂安·霍纳近日表示，如果要出任法拉利的新任车队领队，他愿意放弃自己对车队股份的要求。\n\n马拉内罗这支车队正在寻找弗雷德·瓦塞尔的替代者——瓦塞尔已于12月14日辞职，目前由CEO贝内代托·维尼亚临时负责车队事务。\n\n自2025年7月被红牛解职以来，霍纳一直远离一级方程式围场。在他执掌车队的20年里，红牛赢得了8个车手总冠军和6个制造商总冠军。\n\n这位英国人讨论过重返锦标赛的可能性。他此前曾表态，想要一支车队的股份才会被请回去，但法拉利可能是这个原则的例外。\n\n夏尔·勒克莱尔（法拉利）、刘易斯·汉密尔顿（法拉利）\n\n图片来源：Alex Slitz / Getty Images\n\n据Motorsport意大利站了解，霍纳「即使没有股份作为回报，也愿意接受跃马的挑战」，而法拉利执行董事长约翰·埃尔坎正在努力说服这位53岁的人选前往马拉内罗。\n\n但这笔价钱不会便宜。按照该报道的说法，霍纳要求在马拉内罗拥有完整的权力，而他为移师意大利所提出的薪酬诉求也相当可观。\n\n在2026年早些时候接受《泰晤士报》采访时，霍纳曾把与法拉利共事形容为「梦想」，并补充说：「可以说它是F1里一头沉睡的巨人。」\n\n在英国大奖赛走访围场时，他也谈到了重返F1的可能。「你看，我很享受这段离开的时光，」他当时对Sky Sports F1说。「我和红牛那帮人连续干了20年。在那之前我显然也在做别的事情，所以这是我头一回有段时间能从那台仓鼠转轮上下来。」\n\n「但对我来说，我只会考虑做对的那件事——一件说到底真正有机会赢下胜利的事情。」",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s1200/christian-horner-a10884737-b704-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "前红牛赛车CEO兼车队领队克里斯蒂安·霍纳近日表示，如果要出任法拉利的新任车队领队，他愿意放弃自己对车队股份的要求。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "马拉内罗这支车队正在寻找弗雷德·瓦塞尔的替代者——瓦塞尔已于12月14日辞职，目前由CEO贝内代托·维尼亚临时负责车队事务。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "自2025年7月被红牛解职以来，霍纳一直远离一级方程式围场。在他执掌车队的20年里，红牛赢得了8个车手总冠军和6个制造商总冠军。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这位英国人讨论过重返锦标赛的可能性。他此前曾表态，想要一支车队的股份才会被请回去，但法拉利可能是这个原则的例外。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/6x7Le7JY/s1200/charles-leclerc-ferrari-lewis-.webp",
+        "alt": "夏尔·勒克莱尔（法拉利）、刘易斯·汉密尔顿（法拉利）",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "夏尔·勒克莱尔（法拉利）、刘易斯·汉密尔顿（法拉利）"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Alex Slitz / Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "据Motorsport意大利站了解，霍纳「即使没有股份作为回报，也愿意接受跃马的挑战」，而法拉利执行董事长约翰·埃尔坎正在努力说服这位53岁的人选前往马拉内罗。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "但这笔价钱不会便宜。按照该报道的说法，霍纳要求在马拉内罗拥有完整的权力，而他为移师意大利所提出的薪酬诉求也相当可观。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在2026年早些时候接受《泰晤士报》采访时，霍纳曾把与法拉利共事形容为「梦想」，并补充说：「可以说它是F1里一头沉睡的巨人。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在英国大奖赛走访围场时，他也谈到了重返F1的可能。「你看，我很享受这段离开的时光，」他当时对Sky Sports F1说。「我和红牛那帮人连续干了20年。在那之前我显然也在做别的事情，所以这是我头一回有段时间能从那台仓鼠转轮上下来。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「但对我来说，我只会考虑做对的那件事——一件说到底真正有机会赢下胜利的事情。」"
+        }
+      ]
+    }
+  ]
+  }
+}
