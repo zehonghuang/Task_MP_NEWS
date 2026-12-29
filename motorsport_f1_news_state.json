@@ -1,47 +1,79 @@
-﻿{
+{
     "source":  "https://www.motorsport.com/f1/news/",
-    "fetched_at":  "2026-12-27T17:44:40+08:00",
-    "count":  10,
+    "fetched_at":  "2026-12-29T11:10:39+08:00",
+    "count":  18,
     "urls":  [
                  {
-                     "url":  "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/",
-                     "text":  "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes Formula 1 F1 Formula 1 13 h Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes"
+                     "url":  "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/",
+                     "text":  "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies Formula 1 F1 Formula 1 6 h Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/",
-                     "text":  "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open Formula 1 F1 Formula 1 15 h Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open"
+                     "url":  "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/",
+                     "text":  "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts Formula 1 F1 Formula 1 8 h Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/",
-                     "text":  "Sergio Perez reveals scale of Cadillac F1\u0027s infrastructure shortcomings Formula 1 F1 Formula 1 18 h Sergio Perez reveals scale of Cadillac F1\u0027s infrastructure shortcomings"
+                     "url":  "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/",
+                     "text":  "Laurent Mekies credited with bringing calm and harmony to Red Bull Formula 1 F1 Formula 1 9 h Laurent Mekies credited with bringing calm and harmony to Red Bull"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/",
-                     "text":  "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo Formula 1 F1 Formula 1 20 h “He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo"
+                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/",
+                     "text":  "F1 2026 recap: Haas making steps forward despite turmoil Formula 1 F1 Formula 1 9 h F1 2026 recap: Haas making steps forward despite turmoil"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/",
-                     "text":  "F1 2026 recap: Williams fails to deliver Formula 1 F1 Formula 1 21 h F1 2026 recap: Williams fails to deliver"
+                     "url":  "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/",
+                     "text":  "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time Formula 1 F1 Formula 1 10 h Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/",
-                     "text":  "Honda reveals why its \"unique technology\" no longer worked under F1\u0027s new rules Formula 1 F1 Formula 1 1 d Honda reveals why its \"unique technology\" no longer worked under F1\u0027s new rules"
+                     "url":  "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/",
+                     "text":  "Bruno Senna: “No reason” a woman can’t be F1 champion Formula 1 F1 Formula 1 10 h Bruno Senna: “No reason” a woman can’t be F1 champion"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/",
-                     "text":  "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari Formula 1 F1 Formula 1 1 d Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari"
+                     "url":  "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/",
+                     "text":  "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac Formula 1 F1 Formula 1 12 h The crucial lesson Sergio Perez didn’t expect to learn at Cadillac"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/",
-                     "text":  "Oscar Piastri: First time in my career I had to adapt so much Formula 1 F1 Formula 1 1 d Oscar Piastri: First time in my career I had to adapt so much"
+                     "url":  "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/",
+                     "text":  "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli Formula 1 F1 Formula 1 12 h Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/",
-                     "text":  "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership Formula 1 F1 Formula 1 1 d F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership"
+                     "url":  "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/",
+                     "text":  "Stefano Domenicali says F1 movie sequel is already being made with different projects following Formula 1 F1 Formula 1 13 h Stefano Domenicali says F1 movie sequel is already being made with different projects following"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/",
-                     "text":  "Guenther Steiner explains why Red Bull\u0027s F1 leadership overhaul could pay off in 2027 Formula 1 F1 Formula 1 1 d Guenther Steiner explains why Red Bull\u0027s F1 leadership overhaul could pay off in 2027"
+                     "url":  "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/",
+                     "text":  "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026 Formula 1 F1 Formula 1 13 h Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/either-one-could-have-won-former-ferrari-sporting-director-says-felipe-massa-had-kimi-raikkonens-sp/10885223/",
+                     "text":  "Ferrari Sporting Director: Felipe Massa could have won Kimi Räikkönen’s 2007 title Formula 1 F1 Formula 1 14 h Ferrari Sporting Director: Felipe Massa could have won Kimi Räikkönen’s 2007 title"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/",
+                     "text":  "The hidden reasons that affected Alpine\u0027s 2026 F1 season Formula 1 F1 Formula 1 16 h The hidden reasons that affected Alpine\u0027s 2026 F1 season"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/",
+                     "text":  "The three factors behind Red Bull\u0027s slow start to F1 2026 Formula 1 F1 Formula 1 17 h The three factors behind Red Bull\u0027s slow start to F1 2026"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/",
+                     "text":  "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids Formula 1 F1 Formula 1 1 d Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/",
+                     "text":  "F1 2026 recap: Audi’s solid if unspectacular debut season Formula 1 F1 Formula 1 1 d F1 2026 recap: Audi’s solid if unspectacular debut season"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/",
+                     "text":  "This is how close Max Verstappen really came to retiring from F1 in 2026 Formula 1 F1 Formula 1 1 d This is how close Max Verstappen really came to retiring from F1 in 2026"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/",
+                     "text":  "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound Formula 1 F1 Formula 1 1 d Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound"
+                 },
+                 {
+                     "url":  "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/",
+                     "text":  "The one aspect of F1\u0027s rule change that hasn\u0027t been as bad as feared Formula 1 F1 Formula 1 1 d The one aspect of F1\u0027s rule change that hasn\u0027t been as bad as feared"
                  }
              ]
 }

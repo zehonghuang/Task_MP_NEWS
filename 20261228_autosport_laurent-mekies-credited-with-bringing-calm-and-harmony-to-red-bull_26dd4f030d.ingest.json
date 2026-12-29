@@ -1,0 +1,142 @@
+{
+  "id": "n_autosport_20261228_26dd4f030d",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "梅基斯 / 重塑红牛团队氛围",
+  "tags": ["mekies", "red-bull", "verstappen", "3", "antonelli", "12", "david-croft", "bernie-collins", "sky-sports", "aston-martin", "mclaren", "mercedes"],
+  "title": "梅基斯首个完整赛季被认为为红牛带来平静与和谐",
+  "summary": "据Sky Sports F1首席解说大卫·克罗夫特评价，红牛车队负责人洛朗·梅基斯在执掌车队的首个完整赛季里，为这支米尔顿凯恩斯车队带来了平静与「和谐」。梅基斯2025年7月接替克里斯蒂安·霍纳，他的第一个完整赛季恰逢红牛与福特合作、以引擎制造商身份首秀。许多人预期这会是艰难的一年，但四届世界冠军马克斯·维斯塔潘最终以车手亚军完赛，冠军属于梅赛德斯的基米·安东内利——他成为这项系列赛史上最年轻的冠军。随着梅赛德斯在巴西锁定总冠军，红牛以1分之差力压迈凯伦获得车队季军。克罗夫特认为梅基斯应当分享大部分功劳，并称此前几个赛季的紧张气氛已经消失。2027赛季将于3月12日至14日的巴林大奖赛开启。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s1200/laurent-mekies-red-bull-racing-a10885334-b707-2.webp",
+  "published_at": "2026-12-28T18:00:03+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "据Sky Sports F1首席解说大卫·克罗夫特评价，红牛车队负责人洛朗·梅基斯在自己执掌车队的首个完整赛季里，为这支米尔顿凯恩斯车队带来了平静与「和谐」。\n\n梅基斯在2025年7月接替克里斯蒂安·霍纳，而他的首个完整赛季恰逢红牛以引擎制造商身份首秀——这一身份与福特合作达成。\n\n许多人预期这会是艰难的一年，但四届世界冠军马克斯·维斯塔潘在车手积分榜上排名第二，仅次于梅赛德斯的基米·安东内利，后者成为这项系列赛历史上最年轻的冠军。随着梅赛德斯在巴西锁定总冠军，红牛以1分之差力压迈凯伦，取得车队积分榜第三。\n\n克罗夫特在Sky Sports的《The F1 Show》赛季回顾节目中，把相当大的一份功劳归给了梅基斯。\n\n马克斯·维斯塔潘，红牛车队\n\n图片来源：Alex Bierens de Haan / LAT Images via Getty Images\n\n「这也是洛朗·梅基斯作为车队负责人的首个完整赛季。他完全可以对自己完成的工作非常满意。」克罗夫特说，「他为车队带来了平静。」\n\n他还补充说，此前几个赛季的紧张气氛已经消失。「如今的红牛有一种和谐感，而这只会让他们在未来受益。」他说。\n\nSky的策略专家、前阿斯顿·马丁策略师伯尼·科林斯表示，红牛在整个冬季被普遍认为远不如实际表现强劲。\n\n「红牛进入这一年时比我们预期的强得多。」科林斯说，「冬季里有大量讨论关于他们的引擎会有多差、这一年对他们来说会有多灾难。马克斯是不是该看看别处？但后来他们的表现远远超出我们的预期。」\n\n2027年F1赛季将于3月12日至14日的巴林大奖赛拉开战幕。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s1200/laurent-mekies-red-bull-racing-a10885334-b707-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "据Sky Sports F1首席解说大卫·克罗夫特评价，红牛车队负责人洛朗·梅基斯在自己执掌车队的首个完整赛季里，为这支米尔顿凯恩斯车队带来了平静与「和谐」。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "梅基斯在2025年7月接替克里斯蒂安·霍纳，而他的首个完整赛季恰逢红牛以引擎制造商身份首秀——这一身份与福特合作达成。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "许多人预期这会是艰难的一年，但四届世界冠军马克斯·维斯塔潘在车手积分榜上排名第二，仅次于梅赛德斯的基米·安东内利，后者成为这项系列赛历史上最年轻的冠军。随着梅赛德斯在巴西锁定总冠军，红牛以1分之差力压迈凯伦，取得车队积分榜第三。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "克罗夫特在Sky Sports的《The F1 Show》赛季回顾节目中，把相当大的一份功劳归给了梅基斯。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/YP74N9G2/s1200/max-verstappen-red-bull-racing.webp",
+        "alt": "马克斯·维斯塔潘，红牛车队",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "马克斯·维斯塔潘，红牛车队"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：Alex Bierens de Haan / LAT Images via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「这也是洛朗·梅基斯作为车队负责人的首个完整赛季。他完全可以对自己完成的工作非常满意。」克罗夫特说，「他为车队带来了平静。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "他还补充说，此前几个赛季的紧张气氛已经消失。「如今的红牛有一种和谐感，而这只会让他们在未来受益。」他说。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "Sky的策略专家、前阿斯顿·马丁策略师伯尼·科林斯表示，红牛在整个冬季被普遍认为远不如实际表现强劲。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「红牛进入这一年时比我们预期的强得多。」科林斯说，「冬季里有大量讨论关于他们的引擎会有多差、这一年对他们来说会有多灾难。马克斯是不是该看看别处？但后来他们的表现远远超出我们的预期。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "2027年F1赛季将于3月12日至14日的巴林大奖赛拉开战幕。"
+        }
+      ]
+    }
+  ]
+  }
+}
