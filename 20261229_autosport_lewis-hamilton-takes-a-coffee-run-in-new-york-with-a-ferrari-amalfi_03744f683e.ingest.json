@@ -1,0 +1,115 @@
+{
+  "id": "n_autosport_20261229_03744f683e",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "汉密尔顿 / 法拉利生活方式",
+  "tags": ["hamilton", "44", "leclerc", "16", "ferrari", "amalfi", "new-york", "soho", "ferrari-style", "sf-27", "mercedes", "barcelona-catalunya", "mexico"],
+  "title": "刘易斯·汉密尔顿开着法拉利Amalfi在纽约买咖啡",
+  "summary": "刘易斯·汉密尔顿把法拉利车库换成了纽约街头：法拉利美国拍摄、潮流媒体Hypebeast分享的一组合作图片里，这位七届世界冠军身着米色长风衣、手端咖啡，站在品牌新开业的苏荷Ferrari Style旗舰店外，身旁停着一台深绿色Amalfi。这款前置引擎GT跑车2025年7月发布、接替Roma，搭载3.9升双涡轮V8输出640马力。这组图片也正值汉密尔顿效力法拉利的第二个赛季收官——41岁的他在巴塞罗那-加泰罗尼亚拿下为车队赢得的首个大奖赛冠军，在墨西哥拿到首个杆位，年度排名第五并领先队友勒克莱尔21分。法拉利将于2月17日发布2027年赛车SF-27。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s1200/lewis-hamilton-ferrari-a10885423-b708-2.webp",
+  "published_at": "2026-12-29T13:35:03+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "刘易斯·汉密尔顿把法拉利车库换成了纽约街头，在这家意大利厂商最新发布的一组图片中，他与法拉利Amalfi一同出镜。\n\n这些照片由法拉利美国拍摄，并由Hypebeast以汉密尔顿与法拉利合作贴文的形式分享，画面中这位法拉利车队车手站在品牌近期开业的苏荷Ferrari Style旗舰店外。\n\n汉密尔顿手里端着一杯咖啡，身穿米色长风衣、阔腿西裤，戴着深色墨镜，身旁的鹅卵石街边停着一台深绿色的Amalfi。\n\n「连刘易斯·汉密尔顿买咖啡都开着一台法拉利，」Hypebeast写道。这条贴文迄今已收获近2.8万个赞。\n\nAmalfi是法拉利最新的前置引擎GT跑车，2025年7月亮相，作为Roma的继任车型。它由一台3.9升双涡轮增压V8驱动，输出640马力，0-100公里/小时加速只需3.3秒，极速可达320公里/小时。\n\n这家苏荷门店位于王子街与默瑟街的转角，11月开业，是法拉利在纽约的首家旗舰店。店里销售该品牌的时装系列，并设有一间高级定制工坊——全球仅此两间，另一间位于法拉利的伦敦旗舰店。\n\n自2025年初从梅赛德斯转投法拉利车队以来，汉密尔顿充分拥抱了法拉利的时装与生活方式一面，并经常身着Ferrari Style单品抵达比赛现场。\n\n这组图片出现在这位41岁车手效力法拉利的第二个赛季末尾，而这一季他有了长足的改善。汉密尔顿在巴塞罗那-加泰罗尼亚大奖赛上为法拉利拿下首个大奖赛冠军，在墨西哥为车队赢得个人首个大奖赛杆位，最终在车手积分榜上排名第五，领先队友夏尔·勒克莱尔21分。\n\n法拉利将于2月17日发布自己的2027年赛车SF-27。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s1200/lewis-hamilton-ferrari-a10885423-b708-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "刘易斯·汉密尔顿把法拉利车库换成了纽约街头，在这家意大利厂商最新发布的一组图片中，他与法拉利Amalfi一同出镜。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这些照片由法拉利美国拍摄，并由Hypebeast以汉密尔顿与法拉利合作贴文的形式分享，画面中这位法拉利车队车手站在品牌近期开业的苏荷Ferrari Style旗舰店外。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "汉密尔顿手里端着一杯咖啡，身穿米色长风衣、阔腿西裤，戴着深色墨镜，身旁的鹅卵石街边停着一台深绿色的Amalfi。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「连刘易斯·汉密尔顿买咖啡都开着一台法拉利，」Hypebeast写道。这条贴文迄今已收获近2.8万个赞。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "Amalfi是法拉利最新的前置引擎GT跑车，2025年7月亮相，作为Roma的继任车型。它由一台3.9升双涡轮增压V8驱动，输出640马力，0-100公里/小时加速只需3.3秒，极速可达320公里/小时。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这家苏荷门店位于王子街与默瑟街的转角，11月开业，是法拉利在纽约的首家旗舰店。店里销售该品牌的时装系列，并设有一间高级定制工坊——全球仅此两间，另一间位于法拉利的伦敦旗舰店。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "自2025年初从梅赛德斯转投法拉利车队以来，汉密尔顿充分拥抱了法拉利的时装与生活方式一面，并经常身着Ferrari Style单品抵达比赛现场。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "这组图片出现在这位41岁车手效力法拉利的第二个赛季末尾，而这一季他有了长足的改善。汉密尔顿在巴塞罗那-加泰罗尼亚大奖赛上为法拉利拿下首个大奖赛冠军，在墨西哥为车队赢得个人首个大奖赛杆位，最终在车手积分榜上排名第五，领先队友夏尔·勒克莱尔21分。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "法拉利将于2月17日发布自己的2027年赛车SF-27。"
+        }
+      ]
+    }
+  ]
+  }
+}

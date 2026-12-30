@@ -1,0 +1,169 @@
+{
+  "id": "n_autosport_20261229_1060c236fb",
+  "layout_code": "STANDARD",
+  "type_code": "REGULATION",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "本·苏莱耶姆 / 车手限薪设想",
+  "tags": ["fia", "sulayem", "verstappen", "3", "driver-salaries", "budget-cap", "dubai", "power-unit", "sustainable-fuels", "forbes"],
+  "title": "FIA主席本·苏莱耶姆提议设立F1车手薪酬津贴以限制工资",
+  "summary": "FIA主席穆罕默德·本·苏莱耶姆在迪拜举行的世界体育峰会上提出，F1应当考虑对车手的薪酬设上限，并自嘲这个主意会让他「再次不受欢迎」。他没有点名，但指出有些车手的收入超过1.1亿美元，还打趣说「别叫上限，叫津贴，这样他们就不会不高兴」。他同时批评围场其他地方的开支：称有一家车队三年在引擎研发上花了20亿美元，单台F1变速箱成本可高达900万欧元，而新引擎规则配套推出的可持续燃料对部分车队来说接近每升500欧元，「不可接受」。他并未说明这个「津贴」应为多少，也没说FIA是否打算正式向车队提出。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s1200/mohammed-bin-sulayem-president-a10885454-b708-2.webp",
+  "published_at": "2026-12-29T14:11:46+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "FIA主席穆罕默德·本·苏莱耶姆提出，F1应当考虑对车手的薪酬设置上限，并开玩笑说这个主意会让他再次变得不受欢迎。\n\n本·苏莱耶姆周一在迪拜举行的世界体育峰会上发言时，点出了F1收入最高那批车手拿到的巨额数字——Motorsport.com巴西版的报道对此有所披露。\n\n「有些车手，我不点名，我们说的是超过1.1亿美元，」这位FIA主席说。「所以我们别搞什么上限，就叫它津贴好了，这样他们就不会恼火。我相信自己很快又会被人讨厌。」\n\n他没有说明这样一项「津贴」应该是多少，也没有透露FIA是否打算正式向各车队提出这一议题。\n\nF1在2021年引入预算上限，用以限制各车队每个赛季可以花掉的钱，但车手薪酬属于被排除在预算上限之外的成本之一。\n\nFIA主席穆罕默德·本·苏莱耶姆\n\n图片来源：EYE4images / NurPhoto via Getty Images\n\n本·苏莱耶姆还批评了F1其他方面的开支。他没有点名具体厂商，但表示有一家车队在三年里为引擎研发花了20亿美元。\n\n「这真的很荒唐。那笔开支本来是可以避免的，」他说。\n\n他还补充说，一台F1变速箱的成本可以高达900万欧元，并对今年随新引擎规则一同引入的可持续燃料的价格提出质疑。\n\n「我们拥有效率最高的引擎，热效率接近60%。但一升燃料要花多少钱？对某些车队来说，我们说的是接近每升500欧元。这不可接受，」他说。\n\nF1车手薪水前十\n\n根据《福布斯》2026年12月初的一份报道，四届世界冠军马克斯·维斯塔潘是2026年收入最高的车手，达到7250万美元。\n\n以下所有数字均已包含各类奖金。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s1200/mohammed-bin-sulayem-president-a10885454-b708-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "FIA主席穆罕默德·本·苏莱耶姆提出，F1应当考虑对车手的薪酬设置上限，并开玩笑说这个主意会让他再次变得不受欢迎。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "本·苏莱耶姆周一在迪拜举行的世界体育峰会上发言时，点出了F1收入最高那批车手拿到的巨额数字——Motorsport.com巴西版的报道对此有所披露。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「有些车手，我不点名，我们说的是超过1.1亿美元，」这位FIA主席说。「所以我们别搞什么上限，就叫它津贴好了，这样他们就不会恼火。我相信自己很快又会被人讨厌。」"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "他没有说明这样一项「津贴」应该是多少，也没有透露FIA是否打算正式向各车队提出这一议题。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "F1在2021年引入预算上限，用以限制各车队每个赛季可以花掉的钱，但车手薪酬属于被排除在预算上限之外的成本之一。"
+        }
+      ]
+    },
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/mgl/2jEDLab0/s1200/fia-president-mohammed-ben-sul.webp",
+        "alt": "FIA主席穆罕默德·本·苏莱耶姆",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "FIA主席穆罕默德·本·苏莱耶姆"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "图片来源：EYE4images / NurPhoto via Getty Images"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "本·苏莱耶姆还批评了F1其他方面的开支。他没有点名具体厂商，但表示有一家车队在三年里为引擎研发花了20亿美元。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「这真的很荒唐。那笔开支本来是可以避免的，」他说。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "他还补充说，一台F1变速箱的成本可以高达900万欧元，并对今年随新引擎规则一同引入的可持续燃料的价格提出质疑。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「我们拥有效率最高的引擎，热效率接近60%。但一升燃料要花多少钱？对某些车队来说，我们说的是接近每升500欧元。这不可接受，」他说。"
+        }
+      ]
+    },
+    {
+      "name": "h2",
+      "children": [
+        {
+          "type": "text",
+          "text": "F1车手薪水前十"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "根据《福布斯》2026年12月初的一份报道，四届世界冠军马克斯·维斯塔潘是2026年收入最高的车手，达到7250万美元。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "以下所有数字均已包含各类奖金。"
+        }
+      ]
+    }
+  ]
+  }
+}
