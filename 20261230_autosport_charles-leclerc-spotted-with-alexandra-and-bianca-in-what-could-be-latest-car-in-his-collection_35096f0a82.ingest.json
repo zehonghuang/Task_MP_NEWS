@@ -1,0 +1,124 @@
+{
+  "id": "n_autosport_20261230_35096f0a82",
+  "layout_code": "STANDARD",
+  "type_code": "PADDOCK",
+  "pinned": false,
+  "weight": 0,
+  "tag_text": "勒克莱尔 / 新增家用SUV",
+  "tags": ["leclerc", "16", "ferrari", "range-rover", "alexandra", "bianca", "monaco", "monte-carlo", "abu-dhabi", "812-competizione-aperta", "robb-report"],
+  "title": "夏尔·勒克莱尔被拍到驾驶疑似其收藏中最新一辆豪车",
+  "summary": "在成为父亲不到两个月后，勒克莱尔被拍到与妻子亚历山德拉、女儿比安卡同坐一辆银色揽胜，为他以法拉利闻名的收藏添上一辆家用SUV。据Robb Report统计，勒克莱尔的车库由七辆法拉利组成，包括一辆定制版812 Competizione Aperta以及他效力马拉内罗首个赛季所用的那辆F1赛车。他在阿布扎比大奖赛周末表示，初为人父让漫长赛季的收官有了不同的感受，而自己也期待休赛期。",
+  "cover_url": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s1200/charles-leclerc-ferrari-a10885568-b708-2.webp",
+  "published_at": "2026-12-30T11:18:08+00:00",
+  "time_text": "",
+  "timezone_name": "Asia/Shanghai",
+  "source": {
+    "name": "Autosport",
+    "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/"
+  },
+  "content": {
+    "format_code": "RICH_TEXT_NODES",
+    "text": "法拉利F1车手夏尔·勒克莱尔似乎在一间更多以法拉利闻名的车库里添了一辆家用SUV——距离他成为父亲还不到两个月。\n\n发布在Instagram上的照片显示，这位摩纳哥车手身边是一辆银色揽胜，该账号称这是勒克莱尔与妻子亚历山德拉的新车。\n\n「今天早上有人看到查尔斯和亚历山德拉带着比安卡坐在他们的新车里！这一家三口今早开着新车出来短暂兜风，吸引了不少目光。」该账号在Instagram上写道。\n\n勒克莱尔和亚历山德拉本人都没有在自己的账号上晒出这辆车。\n\n对这样一位车手而言，这是一件实用的补充——他的收藏中包括一辆定制版的法拉利812 Competizione Aperta，本月初它还曾在蒙特卡洛街头被拍到。\n\n勒克莱尔与亚历山德拉今年2月在摩纳哥举行了一场私密婚礼，随后在11月初迎来了两人的第一个孩子比安卡。\n\n在12月初的阿布扎比大奖赛上表态时，勒克莱尔说，成为父亲让一个漫长赛季的收官变得不一样了。\n\n「那是一种极其特别的感受，是我永远不会忘记的时刻，」勒克莱尔在阿布扎比大奖赛周末谈及初为人父时说。「话虽如此，鉴于眼下正在发生的种种事情，我很期待这个间歇期——就这么说吧。\n\n夏尔·勒克莱尔的跑车收藏\n\n据Robb Report报道，勒克莱尔的车库由七辆法拉利组成，其中包括他效力马拉内罗车队首个赛季所用的那辆F1赛车。",
+    "nodes": [
+    {
+      "name": "img",
+      "attrs": {
+        "src": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s1200/charles-leclerc-ferrari-a10885568-b708-2.webp",
+        "alt": "Motorsport.com配图",
+        "mode": "widthFix",
+        "style": "width:100%;display:block;"
+      }
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "法拉利F1车手夏尔·勒克莱尔似乎在一间更多以法拉利闻名的车库里添了一辆家用SUV——距离他成为父亲还不到两个月。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "发布在Instagram上的照片显示，这位摩纳哥车手身边是一辆银色揽胜，该账号称这是勒克莱尔与妻子亚历山德拉的新车。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「今天早上有人看到查尔斯和亚历山德拉带着比安卡坐在他们的新车里！这一家三口今早开着新车出来短暂兜风，吸引了不少目光。」该账号在Instagram上写道。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "勒克莱尔和亚历山德拉本人都没有在自己的账号上晒出这辆车。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "对这样一位车手而言，这是一件实用的补充——他的收藏中包括一辆定制版的法拉利812 Competizione Aperta，本月初它还曾在蒙特卡洛街头被拍到。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "勒克莱尔与亚历山德拉今年2月在摩纳哥举行了一场私密婚礼，随后在11月初迎来了两人的第一个孩子比安卡。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "在12月初的阿布扎比大奖赛上表态时，勒克莱尔说，成为父亲让一个漫长赛季的收官变得不一样了。"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "「那是一种极其特别的感受，是我永远不会忘记的时刻，」勒克莱尔在阿布扎比大奖赛周末谈及初为人父时说。「话虽如此，鉴于眼下正在发生的种种事情，我很期待这个间歇期——就这么说吧。"
+        }
+      ]
+    },
+    {
+      "name": "h2",
+      "children": [
+        {
+          "type": "text",
+          "text": "夏尔·勒克莱尔的跑车收藏"
+        }
+      ]
+    },
+    {
+      "name": "p",
+      "children": [
+        {
+          "type": "text",
+          "text": "据Robb Report报道，勒克莱尔的车库由七辆法拉利组成，其中包括他效力马拉内罗车队首个赛季所用的那辆F1赛车。"
+        }
+      ]
+    }
+  ]
+  }
+}

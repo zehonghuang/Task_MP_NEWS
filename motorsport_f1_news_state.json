@@ -1,47 +1,43 @@
 {
     "source":  "https://www.motorsport.com/f1/news/",
-    "fetched_at":  "2026-12-30T16:23:29+08:00",
-    "count":  10,
+    "fetched_at":  "2026-12-31T09:54:00+08:00",
+    "count":  9,
     "urls":  [
                  {
-                     "url":  "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/",
-                     "text":  "Simone Resta on the choices, doubts and strategies behind Mercedes\u0027 title win Formula 1 F1 Formula 1 14 h Simone Resta on the choices, doubts and strategies behind Mercedes\u0027 title win"
+                     "url":  "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/",
+                     "text":  "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows \u0027should\u0027ve been straight in a room\u0027 Formula 1 F1 Formula 1 5 h Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows \u0027should\u0027ve been straight in a room\u0027"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/",
-                     "text":  "\"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026 Formula 1 F1 Formula 1 16 h \"The Pogacar of F1\" – Max Verstappen jokes about mastering yo-yo racing in 2026"
+                     "url":  "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/",
+                     "text":  "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna Formula 1 F1 Formula 1 7 h Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/",
-                     "text":  "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries Formula 1 F1 Formula 1 18 h FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries"
+                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/",
+                     "text":  "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season Formula 1 F1 Formula 1 8 h F1 2026 Recap: Racing Bulls leads the midfield after best-ever season"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/",
-                     "text":  "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi Formula 1 F1 Formula 1 18 h Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi"
+                     "url":  "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/",
+                     "text":  "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote Formula 1 F1 Formula 1 11 h Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
-                     "text":  "Sepang denies talks over hosting F1’s 2027 season opener Formula 1 F1 Formula 1 19 h Sepang denies talks over hosting F1’s 2027 season opener"
+                     "url":  "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/",
+                     "text":  "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026 Formula 1 F1 Formula 1 12 h \"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/",
-                     "text":  "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles” Formula 1 F1 Formula 1 20 h Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”"
+                     "url":  "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/",
+                     "text":  "Lewis Hamilton\u0027s 2026 Christmas present to Ferrari F1 staff revealed Formula 1 F1 Formula 1 13 h Lewis Hamilton\u0027s 2026 Christmas present to Ferrari F1 staff revealed"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/",
-                     "text":  "Why Williams\u0027 50th celebration will be a weird mix of pride and guilt Formula 1 F1 Formula 1 20 h Why Williams\u0027 50th celebration will be a weird mix of pride and guilt"
+                     "url":  "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/",
+                     "text":  "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate Formula 1 F1 Formula 1 14 h Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/",
-                     "text":  "Zak Brown puts McLaren Speedtail production prototype up for sale Formula 1 F1 Formula 1 20 h Zak Brown puts McLaren Speedtail production prototype up for sale"
+                     "url":  "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/",
+                     "text":  "Charles Leclerc spotted in what could be latest luxury car in his collection Formula 1 F1 Formula 1 14 h Charles Leclerc spotted in what could be latest luxury car in his collection"
                  },
                  {
-                     "url":  "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/",
-                     "text":  "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report Formula 1 F1 Formula 1 21 h Ferrari considers Christian Horner for team chief role despite CEO opposition - Report"
-                 },
-                 {
-                     "url":  "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/",
-                     "text":  "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel Formula 1 F1 Formula 1 23 h F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel Trending 1 . \u003cdiv class=\"flex-1 border-b border"
+                     "url":  "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/",
+                     "text":  "Red Bull explains what was behind Max Verstappen\u0027s mysterious issue in 2026 Formula 1 F1 Formula 1 16 h Red Bull explains what was behind Max Verstappen\u0027s mysterious issue in 2026"
                  }
              ]
 }
